@@ -1,0 +1,192 @@
+site_name: Topixity Wiki
+site_url: https://wiki.topixity.hu/
+site_description: A Topixity Network hivatalos játékos wiki-je — rangok, parancsok, útmutatók
+site_author: Topixity Team
+copyright: "&copy; Topixity Network"
+
+repo_url: https://github.com/Topixity/topixity-wiki
+repo_name: Topixity/topixity-wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: hu
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.highlight
+    - search.share
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.tooltips
+    - toc.follow
+    - announce.dismiss
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Világos téma
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Sötét téma
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  favicon: assets/img/favicon.svg
+  logo: assets/img/logo.svg
+
+extra_css:
+  - assets/css/topixity.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/topixity
+      name: Discord
+    - icon: fontawesome/brands/youtube
+      link: https://youtube.com/@TopicOne
+      name: YouTube
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.keys
+  - pymdownx.smartsymbols
+
+plugins:
+  - search:
+      lang:
+        - hu
+        - en
+  - glightbox
+
+nav:
+  - Kezdőlap: index.md
+  - Kezdés:
+      - kezdes/index.md
+      - Csatlakozás (Java): kezdes/csatlakozas-java.md
+      - Csatlakozás (Bedrock): kezdes/csatlakozas-bedrock.md
+      - Első belépés (nLogin): kezdes/elsobelepes.md
+      - Túlélés alapok: kezdes/alapok.md
+      - GYIK: kezdes/gyik.md
+  - Rangok:
+      - rangok/index.md
+      - Bronze: rangok/bronze.md
+      - Golden: rangok/golden.md
+      - Ultimate: rangok/ultimate.md
+      - PVP: rangok/pvp.md
+      - Összehasonlító táblázat: rangok/osszehasonlitas.md
+  - Webshop:
+      - webshop/index.md
+      - Vásárlás menete: webshop/vasarlas.md
+      - Spawn tojások: webshop/tojasok.md
+      - Spawnerek: webshop/spawnerek.md
+      - GYIK: webshop/gyik.md
+  - Parancsok:
+      - parancsok/index.md
+      - Alapparancsok: parancsok/alapok.md
+      - Home rendszer: parancsok/home.md
+      - TPA: parancsok/tpa.md
+      - Chat: parancsok/chat.md
+      - Teljes lista: parancsok/teljes-lista.md
+  - Lands (Területvédelem):
+      - lands/index.md
+      - Tutorial: lands/tutorial.md
+      - Flag-ek és beállítások: lands/flagek.md
+      - Tagok és role-ok: lands/tagok.md
+      - Bérbeadás: lands/berbeado.md
+      - Korlátok: lands/korlatok.md
+  - Shopok:
+      - shopok/index.md
+      - ChestShop: shopok/chestshop.md
+      - AuctionHouse (/ah): shopok/auctionhouse.md
+      - VirtualShop (/vshop): shopok/virtualshop.md
+      - "/buy webshop GUI": shopok/buy.md
+  - AuraSkills:
+      - auraskills/index.md
+      - Skill-ek: auraskills/skill-ek.md
+      - Stat-ok: auraskills/statok.md
+      - Mana és HP: auraskills/mana-hp.md
+  - Jutalmak:
+      - jutalmak/index.md
+      - Napi jutalom (/reward): jutalmak/daily.md
+      - Daily questek: jutalmak/quests.md
+      - Tag-ek: jutalmak/tags.md
+      - Pénzkeresés: jutalmak/penz.md
+  - SMP-DEV:
+      - szerverek/smp-dev/index.md
+      - Áttekintés: szerverek/smp-dev/attekintes.md
+      - Incendium (Nether expansion): szerverek/smp-dev/incendium.md
+      - SeedSafe (terrain): szerverek/smp-dev/seedsafe.md
+      - Spawner gazdálkodás: szerverek/smp-dev/spawnerek.md
+  - Voice Chat:
+      - voicechat/index.md
+      - Beállítás: voicechat/beallitas.md
+      - Parancsok: voicechat/parancsok.md
+  - Discord:
+      - discord/index.md
+      - Account linkelés: discord/linkeles.md
+      - Csatornák: discord/csatornak.md
+  - Limitációk:
+      - limitaciok/index.md
+  - Plugin részletek:
+      - plugin-config/index.md
+      - AxGraves (sírláda): plugin-config/axgraves.md
+      - AngelChest (death chest): plugin-config/angelchest.md
+      - BetterRTP: plugin-config/betterrtp.md
+      - PvPManager: plugin-config/pvpmanager.md
+      - DailyQuests: plugin-config/dailyquests.md
+      - Brewery (sörfőzés): plugin-config/brewery.md
+      - GSit (ülés/fekvés): plugin-config/gsit.md
+  - Szabályzat:
+      - szabalyzat/index.md
+      - Universal: szabalyzat/universal.md
+      - SMP kiegészítés: szabalyzat/smp.md
+      - PVP kiegészítés: szabalyzat/pvp.md
+      - Etika: szabalyzat/etika.md
