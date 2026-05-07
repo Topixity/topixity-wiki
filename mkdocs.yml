@@ -2,7 +2,7 @@ site_name: Topixity Wiki
 site_url: https://wiki.topixity.hu/
 site_description: A Topixity Network hivatalos játékos wiki-je — rangok, parancsok, útmutatók
 site_author: Topixity Team
-copyright: "&copy; Topixity Network"
+copyright: "&copy; Topixity Network · <a href=\"https://github.com/Topixity/topixity-wiki\">Forráskód</a>"
 
 repo_url: https://github.com/Topixity/topixity-wiki
 repo_name: Topixity/topixity-wiki
@@ -15,24 +15,27 @@ theme:
     text: Inter
     code: JetBrains Mono
   features:
-    - navigation.instant
-    - navigation.instant.progress
-    - navigation.tracking
-    - navigation.tabs
-    - navigation.sections
-    - navigation.expand
-    - navigation.top
-    - navigation.indexes
-    - navigation.footer
-    - search.highlight
-    - search.share
-    - search.suggest
+    - announce.dismiss
+    - content.action.edit
     - content.code.copy
     - content.code.annotate
     - content.tabs.link
     - content.tooltips
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.path
+    - navigation.prune
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - navigation.footer
+    - search.highlight
+    - search.share
+    - search.suggest
     - toc.follow
-    - announce.dismiss
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
@@ -51,11 +54,17 @@ theme:
   icon:
     repo: fontawesome/brands/github
     edit: material/pencil
+    view: material/eye
+    annotation: material/lightbulb-on-outline
   favicon: assets/img/favicon.svg
   logo: assets/img/logo.svg
 
 extra_css:
   - assets/css/topixity.css
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/topixity.js
 
 extra:
   social:
@@ -65,9 +74,28 @@ extra:
     - icon: fontawesome/brands/youtube
       link: https://youtube.com/@TopicOne
       name: YouTube
+    - icon: fontawesome/brands/github
+      link: https://github.com/Topixity
+      name: GitHub
   generator: false
+  status:
+    new: Új
+    deprecated: Elavult
+  analytics:
+    feedback:
+      title: Hasznos volt ez az oldal?
+      ratings:
+        - icon: material/emoticon-happy-outline
+          name: Hasznos volt
+          data: 1
+          note: ":material-heart: Köszönjük a visszajelzést!"
+        - icon: material/emoticon-sad-outline
+          name: Kérlek mondd el mi hiányzik
+          data: 0
+          note: "Köszönjük! Discord-on a `#wiki-feedback` csatornán add tudtunkra."
 
 markdown_extensions:
+  - abbr
   - admonition
   - attr_list
   - def_list
@@ -75,8 +103,11 @@ markdown_extensions:
   - md_in_html
   - tables
   - toc:
-      permalink: true
+      permalink: ""
+      permalink_title: Permalink
       toc_depth: 3
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.betterem
   - pymdownx.caret
   - pymdownx.mark
@@ -86,11 +117,19 @@ markdown_extensions:
       anchor_linenums: true
       line_spans: __span
       pygments_lang_class: true
+      auto_title: true
   - pymdownx.inlinehilite
   - pymdownx.snippets
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
   - pymdownx.tabbed:
       alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.emoji:
@@ -104,7 +143,26 @@ plugins:
       lang:
         - hu
         - en
-  - glightbox
+      separator: "[\\s\\u200b\\-_,:!=\\[\\]()\"`/]+|\\.(?!\\d)|&[lg]t;"
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+  - mermaid2:
+      version: 10.4.0
+  - macros
+  - minify:
+      minify_html: true
+      minify_js: true
+      minify_css: true
+      htmlmin_opts:
+        remove_comments: true
+      cache_safe: true
 
 nav:
   - Kezdőlap: index.md
@@ -135,7 +193,7 @@ nav:
       - TPA: parancsok/tpa.md
       - Chat: parancsok/chat.md
       - Teljes lista: parancsok/teljes-lista.md
-  - Lands (Területvédelem):
+  - Lands:
       - lands/index.md
       - Tutorial: lands/tutorial.md
       - Flag-ek és beállítások: lands/flagek.md
@@ -155,15 +213,15 @@ nav:
       - Mana és HP: auraskills/mana-hp.md
   - Jutalmak:
       - jutalmak/index.md
-      - Napi jutalom (/reward): jutalmak/daily.md
+      - Napi jutalom: jutalmak/daily.md
       - Daily questek: jutalmak/quests.md
       - Tag-ek: jutalmak/tags.md
       - Pénzkeresés: jutalmak/penz.md
   - SMP-DEV:
       - szerverek/smp-dev/index.md
       - Áttekintés: szerverek/smp-dev/attekintes.md
-      - Incendium (Nether expansion): szerverek/smp-dev/incendium.md
-      - SeedSafe (terrain): szerverek/smp-dev/seedsafe.md
+      - Incendium: szerverek/smp-dev/incendium.md
+      - SeedSafe: szerverek/smp-dev/seedsafe.md
       - Spawner gazdálkodás: szerverek/smp-dev/spawnerek.md
   - Voice Chat:
       - voicechat/index.md
@@ -173,17 +231,16 @@ nav:
       - discord/index.md
       - Account linkelés: discord/linkeles.md
       - Csatornák: discord/csatornak.md
-  - Limitációk:
-      - limitaciok/index.md
+  - Limitációk: limitaciok/index.md
   - Plugin részletek:
       - plugin-config/index.md
-      - AxGraves (sírláda): plugin-config/axgraves.md
-      - AngelChest (death chest): plugin-config/angelchest.md
+      - AxGraves: plugin-config/axgraves.md
+      - AngelChest: plugin-config/angelchest.md
       - BetterRTP: plugin-config/betterrtp.md
       - PvPManager: plugin-config/pvpmanager.md
       - DailyQuests: plugin-config/dailyquests.md
-      - Brewery (sörfőzés): plugin-config/brewery.md
-      - GSit (ülés/fekvés): plugin-config/gsit.md
+      - Brewery: plugin-config/brewery.md
+      - GSit: plugin-config/gsit.md
   - Szabályzat:
       - szabalyzat/index.md
       - Universal: szabalyzat/universal.md

@@ -1,0 +1,72 @@
+/* Tooltip styling */
+[data-md-tooltip] {
+  cursor: help;
+  border-bottom: 1px dashed var(--tpx-green-400);
+}
+
+/* Status badges */
+.status-new::before {
+  content: "ÚJ";
+  background: var(--tpx-green-500);
+  color: #000;
+  padding: 1px 6px;
+  font-size: 0.65em;
+  font-weight: 800;
+  border-radius: 4px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.status-deprecated::before {
+  content: "ELAVULT";
+  background: #ff5555;
+  color: white;
+  padding: 1px 6px;
+  font-size: 0.65em;
+  font-weight: 800;
+  border-radius: 4px;
+  margin-right: 6px;
+}
+
+/* Better TOC */
+.md-nav__title {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: var(--md-default-fg-color--lighter);
+}
+
+/* Better content area */
+.md-content {
+  max-width: none;
+}
+
+.md-content__inner {
+  margin-bottom: 4rem;
+}
+
+/* Footer next/prev links */
+.md-footer__direction {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.md-footer__title {
+  font-weight: 600;
+}
+
+.md-footer__inner {
+  border-top: 1px solid rgba(57, 255, 20, 0.1);
+}
+
+/* Center-align content for hero pages */
+.tpx-center {
+  text-align: center;
+}
+
+/* Logo in header — slight glow */
+.md-header__button.md-logo img {
+  filter: drop-shadow(0 0 4px rgba(57, 255, 20, 0.5));
+}
