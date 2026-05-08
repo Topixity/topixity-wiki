@@ -9,7 +9,6 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 | Prefix | `&7` | `Bronze` 🟫 | `Golden` 🟡 | `Ultimate` 🟪 |
 | Belépés tele szerverre | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Más fejére ráülés | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Mob-ráülés | wolf | + 5 mob | + 11 mob | minden |
 | Color chat | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | **Format chat (`&l`, `&o`...)** | :x: | :x: | :x: | :white_check_mark: |
 | Spawn cooldown bypass | :x: | :x: | :white_check_mark: | :white_check_mark: |

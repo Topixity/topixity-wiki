@@ -81,7 +81,6 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - **AutoTreeChop** (lumberjack) — fa egyben kivágható
 - **Brewery** (sörfőzés) — cauldron + barrel hozzáférés
 - **Bungee whitelist bypass** — eseményeken is bemehetsz
-- Lasszó több mob — részletek Discordon
 
 ## Mit nem kap
 

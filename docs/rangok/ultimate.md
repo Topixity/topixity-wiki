@@ -79,7 +79,6 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - **Instant átmenet** a portálon (alap 4 mp)
 
 ### Mobokra ráülhetsz + irányíthatod
-- **MINDEN mob** (`allow.ride.*`)
 
 [:material-shopping: Ultimate vásárlás](https://shop.topixity.hu){ .md-button .md-button--primary }
 
