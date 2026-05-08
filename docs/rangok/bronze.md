@@ -43,9 +43,9 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - `/pets` — pet menü
 
 ### RTP
-- **400$ → 200$** ár
+- $200 → **$100** ár
 - 5000 → **10 000** sugár
-- 10 perc cooldown
+- 5 perc cooldown
 
 - 10p → **15p** védelem
 - 10 perc után unlockolódik

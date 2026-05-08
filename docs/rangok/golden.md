@@ -50,8 +50,8 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 - `/fh` (FilteringHoppers) — szűrt hopperek
 
 ### RTP
-- Overworld: **5p cooldown**, ár 100$, sugár **20 000**
-- **Nether RTP** unlocked! 30p cd, 750$, sugár 2500
+- Overworld: **1 perc cooldown**, ár $50, sugár **15 000**
+- **Nether RTP** unlocked! 10 perc cd, $500, sugár 2500
 
 - 10p → **25p** védelem
 - 15 perc után unlockolódik

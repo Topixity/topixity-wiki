@@ -46,9 +46,9 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - `/kittycannon` — lőj ki egy macskát ami robban (de nem sebez)
 
 ### RTP
-- Overworld: **nincs cooldown**, ár 100$, sugár **∞ (vagy szervermax)**
-- Nether: 15p cd, ár 750$, sugár 5000
-- **End RTP** unlocked! 1ó cd, 1500$, sugár 25000
+- Overworld: **nincs cooldown**, ingyen, sugár **25 000**
+- Nether: 5 perc cd, $250, sugár 5000
+- **End RTP** unlocked! 30 perc cd, $1000, sugár 25 000
 
 - 10p → **40p** védelem
 - 15 perc után unlockolódik

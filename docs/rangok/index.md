@@ -34,7 +34,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 - /heal, /repair (paid)
 - /ec, /craft (díjmentes)
 - /nick, color chat
-- Nether RTP unlocked
+- Nether RTP unlocked (5 000 sugár)
 - $20 000 / $60 000 bónusz
 - $225/h payout
 
