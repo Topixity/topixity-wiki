@@ -48,7 +48,7 @@ A vanilla chunk loader exploit-ok automatikusan detektálva és letiltva vannak:
 | Funkció | Default | Bronze | Golden | Ultimate |
 |---------|---------|--------|--------|----------|
 | Home-ok | 1 | 2 | 3 | **5** |
-| Lands chunks | 100 | 500 | 1000 | **1500** |
+| Lands chunks | 100 | 250 | 500 | **1 000** |
 | ChestShop | 30 | 50 | 75 | **100** |
 | EnderChest sorok | 3 | 4 | 5 | **6** |
 | AxAuctions egyszerre | 1 | 2 | 3 | **5** |

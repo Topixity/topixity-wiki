@@ -19,7 +19,7 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 | Funkció | Játékos | Bronze | Golden | Ultimate |
 |---------|:-------:|:------:|:------:|:--------:|
 | Home-ok | 1 | 2 | 3 | **5** |
-| Lands chunks | 100 | 500 | 1 000 | **1 500** |
+| Lands chunks | 100 | 250 | 500 | **1 000** |
 | Lands ban/unban | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | Lands map | :x: | :x: | :white_check_mark: | :white_check_mark: |
 

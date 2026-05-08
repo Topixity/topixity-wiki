@@ -10,7 +10,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 <div class="tpx-rank-price-sub">30 napra · 4 999 Ft / 90 napra</div>
 
 - 2 home (alap 1)
-- 500 chunk levédés
+- 250 chunk levédés
 - 4 sor EnderChest
 - 50 db ChestShop
 - /feed (paid)
@@ -28,7 +28,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 <div class="tpx-rank-price">3 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra · 9 999 Ft / 90 napra</div>
 
-- 3 home, 1000 chunk
+- 3 home, 500 chunk
 - 5 sor EnderChest
 - 75 db ChestShop
 - /heal, /repair (paid)
@@ -46,7 +46,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 <div class="tpx-rank-price">4 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra · 12 999 Ft / 90 napra</div>
 
-- 5 home, 1500 chunk
+- 5 home, 1 000 chunk
 - 6 sor EnderChest
 - 100 db ChestShop
 - /back ($5000/h)

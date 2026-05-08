@@ -78,7 +78,7 @@ hide:
 <div class="tpx-rank-price-sub">30 napra</div>
 
 - 2 home (1 helyett)
-- 500 chunk levédés
+- 250 chunk levédés
 - 4 sor EnderChest
 - 50 chestshop
 - /feed, /pets, /recipes
@@ -92,7 +92,7 @@ hide:
 <div class="tpx-rank-price">3 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra</div>
 
-- 3 home, 1000 chunk
+- 3 home, 500 chunk
 - 5 sor EnderChest
 - /heal, /repair, /ec, /craft
 - Színes chat
@@ -107,7 +107,7 @@ hide:
 <div class="tpx-rank-price">4 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra</div>
 
-- 5 home, 1500 chunk
+- 5 home, 1 000 chunk
 - 6 sor EnderChest
 - /back, /pp, /slap
 - Bold chat (&l) + format

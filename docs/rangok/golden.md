@@ -29,7 +29,7 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 - **3 db home**
 
 ### Lands
-- **1000 chunk** maximum levédés
+- **500 chunk** maximum levédés
 - `/lands ban <név>` — kibannolsz valakit a területedről
 - `/lands unban <név>` — feloldasz egy bant
 - `/lands map` — térképnézet

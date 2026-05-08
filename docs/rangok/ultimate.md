@@ -30,7 +30,7 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - **5 db home**
 
 ### Lands
-- **1500 chunk** maximum levédés
+- **1000 chunk** maximum levédés
 
 ### EnderChest
 - **6 sor** (54 slot, vanilla maximum)

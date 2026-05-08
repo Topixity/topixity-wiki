@@ -27,7 +27,7 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - **2 db home** (alap 1 helyett) — `essentials.sethome.multiple.bronze-slice`
 
 ### Lands (Területvédelem)
-- **500 chunk** maximum levédés (alap 100 helyett)
+- **250 chunk** maximum levédés (alap 100 helyett)
 - Saját Lands-ed kezelheted, tagjaidat irányíthatod
 
 ### EnderChest
