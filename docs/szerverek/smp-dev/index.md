@@ -60,7 +60,6 @@ Egy **survival multiplayer** szerver Hungarian közönségnek:
 ## Különlegességek
 
 - **End City elytra eltávolítva** → custom recept (4× phantom membrane + 2× diamond block + 2× netherite ingot)
-- **Mending villager-től TILTVA** (anti-exploit) — csak Mending Book-on, librarian trade-ből
 - **End crystal/respawn anchor damage -90%** (PvP balance)
 - **Mace cooldown** — heavy attack után 60s
 - **Nether portal entity loop chunk loader** automatikusan kivédve

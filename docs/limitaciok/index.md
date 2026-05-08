@@ -97,7 +97,6 @@ A vanilla chunk loader exploit-ok automatikusan detektálva és letiltva vannak:
 - **Mace cooldown**: 60 másodperc (heavy attack után)
 
 ### Item & enchantment
-- **Mending villager-től**: TILTVA (nem fog megjelenni a trade-eknél)
 - **Beacon haste cap mode**: a beacon haste effekt kap-os módban
 - **Diamond gear villager trade cost**:
   - Diamond Sword/Axe/Pickaxe: 1 gyémánt
