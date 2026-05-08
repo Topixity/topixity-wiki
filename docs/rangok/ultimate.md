@@ -40,9 +40,6 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 
 ### Új parancsok
 - `/back` — visszateleport halál/teleport után, **1 órás cooldown, 5000$/használat**
-- `/heal` — **díjmentes, cooldown nélkül** (Ultimate bypass)
-- `/repair` — **díjmentes, cooldown nélkül**
-- `/feed` — **díjmentes, cooldown nélkül**
 - `/slap <név>` — lecsapod 5 mp-re a játékost
 - `/near` — 500 blokkon belüli játékosok listája
 - `/hat` — felveszed az itemet a fejedre

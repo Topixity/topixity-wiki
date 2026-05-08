@@ -47,9 +47,6 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 
 | Parancs | Játékos | Bronze | Golden | Ultimate |
 |---------|:-------:|:------:|:------:|:--------:|
-| `/feed` | :x: | $500 / 30p | $500 / 30p | **díjmentes / no cd** |
-| `/heal` | :x: | :x: | $1500 / 30p | **díjmentes / no cd** |
-| `/repair` | :x: | :x: | $1000 / 30p | **díjmentes / no cd** |
 | `/back` | :x: | :x: | :x: | $5000 / 1ó |
 | `/ec`, `/enderchest` | :x: | :x: | :white_check_mark: | :white_check_mark: |
 | `/workbench`, `/wb`, `/craft` | :x: | :x: | :white_check_mark: | :white_check_mark: |

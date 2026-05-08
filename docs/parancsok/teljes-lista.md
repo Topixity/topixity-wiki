@@ -109,9 +109,6 @@ Az összes elérhető parancs egy nagy táblázatban.
 | Parancs | Leírás | Költség | Cooldown |
 |---------|--------|---------|----------|
 | `/back` | Visszateleport | **$5000** | **1 óra** |
-| `/heal` | Élet feltöltés | **díjmentes** | **nincs** |
-| `/repair` | Repair | **díjmentes** | **nincs** |
-| `/feed` | Étel | **díjmentes** | **nincs** |
 | `/pp` `/playerparticles` | Particle GUI | — | — |
 | `/slap <név>` | Lecsap 5mp-re | — | 10 perc |
 | `/near` | Közeli játékosok | — | — |
