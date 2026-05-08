@@ -7,14 +7,14 @@ hide:
 
 <div class="tpx-hero" markdown>
 
-# TOPIXITY WIKI
+# TOPIXITY
 
-<p class="tpx-tagline">Magyarország egyik legnépszerűbb Minecraft szerverhálózata — minden info egy helyen</p>
+<p class="tpx-tagline">A Topixity Network hivatalos játékos kódexe — minden, amit tudni érdemes egy helyen.</p>
 
 <div class="tpx-buttons">
 [Kezdés](kezdes/index.md){ .md-button .md-button--primary }
 [Rangok](rangok/index.md){ .md-button }
-[Webshop :material-shopping:](https://shop.topixity.hu){ .md-button }
+[Webshop](https://shop.topixity.hu){ .md-button }
 </div>
 
 </div>
@@ -22,11 +22,11 @@ hide:
 <div class="tpx-stats">
   <div class="tpx-stat">
     <span class="tpx-stat-value">100+</span>
-    <span class="tpx-stat-label">Telepített plugin</span>
+    <span class="tpx-stat-label">Plugin</span>
   </div>
   <div class="tpx-stat">
     <span class="tpx-stat-value">11</span>
-    <span class="tpx-stat-label">AuraSkills skill</span>
+    <span class="tpx-stat-label">AuraSkill</span>
   </div>
   <div class="tpx-stat">
     <span class="tpx-stat-value">1.20+</span>
@@ -38,7 +38,9 @@ hide:
   </div>
 </div>
 
-## :material-rocket-launch: Kezdj el
+> Egy hely, ahol a túlélés nem csupán mechanika — élmény, közösség, és a legkifinomultabb modern Minecraft eszköztár.
+
+## Belépő pontok
 
 <div class="grid cards" markdown>
 
@@ -46,17 +48,17 @@ hide:
 
     ---
 
-    Java Edition és Bedrock (mobil/console) is támogatott Geyser-en keresztül.
+    Java Edition és Bedrock egyaránt támogatott Geyser-en keresztül.
 
-    [:octicons-arrow-right-24: Csatlakozási útmutató](kezdes/csatlakozas-java.md)
+    [Csatlakozási útmutató →](kezdes/csatlakozas-java.md)
 
 -   :material-account-plus:{ .lg .middle } **Első belépés**
 
     ---
 
-    nLogin authentikáció + Discord auto-login.
+    nLogin authentikáció és Discord auto-login.
 
-    [:octicons-arrow-right-24: Regisztráció](kezdes/elsobelepes.md)
+    [Regisztráció →](kezdes/elsobelepes.md)
 
 -   :material-help-circle:{ .lg .middle } **GYIK**
 
@@ -64,11 +66,11 @@ hide:
 
     Gyakran ismételt kérdések — mielőtt Discord-on írsz.
 
-    [:octicons-arrow-right-24: GYIK](kezdes/gyik.md)
+    [GYIK →](kezdes/gyik.md)
 
 </div>
 
-## :material-medal: Rangok és perkek
+## Rangok
 
 <div class="tpx-ranks" markdown>
 
@@ -77,14 +79,12 @@ hide:
 <div class="tpx-rank-price">1 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra</div>
 
-- 2 home (1 helyett)
-- 250 chunk levédés
-- 4 sor EnderChest
-- 50 chestshop
+- 2 home, 250 chunk levédés
+- 4 sor EnderChest, 50 chestshop
 - /feed, /pets, /recipes
 - $10 000 instant bónusz
 
-[Részletek](rangok/bronze.md){ .md-button }
+[Részletek →](rangok/bronze.md){ .md-button }
 </div>
 
 <div class="tpx-rank-card golden" markdown>
@@ -93,13 +93,11 @@ hide:
 <div class="tpx-rank-price-sub">30 napra</div>
 
 - 3 home, 500 chunk
-- 5 sor EnderChest
-- /heal, /repair, /ec, /craft
-- Színes chat
-- Nether RTP unlocked
+- 5 sor EC, /heal /repair /ec /craft
+- Színes chat, Nether RTP
 - $20 000 instant bónusz
 
-[Részletek](rangok/golden.md){ .md-button }
+[Részletek →](rangok/golden.md){ .md-button }
 </div>
 
 <div class="tpx-rank-card ultimate" markdown>
@@ -107,14 +105,12 @@ hide:
 <div class="tpx-rank-price">4 999 Ft</div>
 <div class="tpx-rank-price-sub">30 napra</div>
 
-- 5 home, 1 000 chunk
-- 6 sor EnderChest
-- /back, /pp, /slap
-- Bold chat (&l) + format
+- 5 home, 1000 chunk
+- 6 sor EC, /back, formázott chat
 - End RTP, no cooldown
 - $30 000 instant bónusz
 
-[Részletek](rangok/ultimate.md){ .md-button }
+[Részletek →](rangok/ultimate.md){ .md-button }
 </div>
 
 <div class="tpx-rank-card pvp" markdown>
@@ -125,17 +121,16 @@ hide:
 - Kék prefix
 - Színes chat
 - Belépés tele szerverre
-- PVP-szervhez
 - (Ultimate-tel jár)
 
-[Részletek](rangok/pvp.md){ .md-button }
+[Részletek →](rangok/pvp.md){ .md-button }
 </div>
 
 </div>
 
-[:material-shopping: Vásárlás](https://shop.topixity.hu){ .md-button .md-button--primary } [:octicons-arrow-right-24: Összehasonlító táblázat](rangok/osszehasonlitas.md){ .md-button }
+[Vásárlás a Webshopon](https://shop.topixity.hu){ .md-button .md-button--primary } [Összehasonlító táblázat](rangok/osszehasonlitas.md){ .md-button }
 
-## :material-book-open-variant: Wiki kategóriák
+## Tartalom indexe
 
 <div class="grid cards" markdown>
 
@@ -143,9 +138,9 @@ hide:
 
     ---
 
-    Az ÖSSZES parancs egy listában — rangostól és cooldowntól.
+    Az ÖSSZES parancs egy listában — rang, költség, cooldown.
 
-    [:octicons-arrow-right-24: Parancsok](parancsok/index.md)
+    [Parancsok →](parancsok/index.md)
 
 -   :material-shield-home:{ .lg .middle } **Lands**
 
@@ -153,15 +148,15 @@ hide:
 
     Területvédelem: claim, flag-ek, role-ok, tagok.
 
-    [:octicons-arrow-right-24: Lands tutorial](lands/index.md)
+    [Lands tutorial →](lands/index.md)
 
--   :material-store:{ .lg .middle } **In-game shopok**
+-   :material-store:{ .lg .middle } **Shopok**
 
     ---
 
     ChestShop, AuctionHouse, VirtualShop használata.
 
-    [:octicons-arrow-right-24: Shopok](shopok/index.md)
+    [Shopok →](shopok/index.md)
 
 -   :material-sword-cross:{ .lg .middle } **AuraSkills**
 
@@ -169,15 +164,15 @@ hide:
 
     11 skill, stat-rendszer, mana/HP, ability-k.
 
-    [:octicons-arrow-right-24: Skill rendszer](auraskills/index.md)
+    [Skill rendszer →](auraskills/index.md)
 
 -   :material-gift:{ .lg .middle } **Jutalmak**
 
     ---
 
-    /reward, /quests, /tags, payout — pénzkereset.
+    /reward, /quests, /tags, payout — pénzkeresés.
 
-    [:octicons-arrow-right-24: Jutalmak](jutalmak/index.md)
+    [Jutalmak →](jutalmak/index.md)
 
 -   :material-fire:{ .lg .middle } **SMP-DEV**
 
@@ -185,7 +180,7 @@ hide:
 
     Incendium nether expansion, paratrooper, knight drops.
 
-    [:octicons-arrow-right-24: SMP-DEV](szerverek/smp-dev/index.md)
+    [SMP-DEV →](szerverek/smp-dev/index.md)
 
 -   :material-microphone:{ .lg .middle } **Voice Chat**
 
@@ -193,7 +188,7 @@ hide:
 
     In-game beszéd Simple Voice Chat plugintel.
 
-    [:octicons-arrow-right-24: VC beállítás](voicechat/index.md)
+    [VC beállítás →](voicechat/index.md)
 
 -   :fontawesome-brands-discord:{ .lg .middle } **Discord**
 
@@ -201,7 +196,7 @@ hide:
 
     Linkelés, csatornák, role-sync, chat sync.
 
-    [:octicons-arrow-right-24: Discord](discord/index.md)
+    [Discord →](discord/index.md)
 
 -   :material-cancel:{ .lg .middle } **Limitációk**
 
@@ -209,14 +204,15 @@ hide:
 
     Chunkloader-tilalom, fly-tilalom, craft fee.
 
-    [:octicons-arrow-right-24: Limitek](limitaciok/index.md)
+    [Limitek →](limitaciok/index.md)
 
 -   :material-puzzle:{ .lg .middle } **Plugin részletek**
 
     ---
 
+    AxGraves, Brewery, GSit, RTP, PvPManager.
 
-    [:octicons-arrow-right-24: Pluginok](plugin-config/index.md)
+    [Pluginok →](plugin-config/index.md)
 
 -   :material-book-open-page-variant:{ .lg .middle } **Szabályzat**
 
@@ -224,7 +220,7 @@ hide:
 
     Universal + SMP + PVP + Etika.
 
-    [:octicons-arrow-right-24: Szabályok](szabalyzat/index.md)
+    [Szabályok →](szabalyzat/index.md)
 
 -   :material-cart:{ .lg .middle } **Webshop**
 
@@ -232,14 +228,14 @@ hide:
 
     Vásárlási útmutató, fizetési módok.
 
-    [:octicons-arrow-right-24: Webshop](webshop/index.md)
+    [Webshop →](webshop/index.md)
 
 </div>
 
-## :material-information: Gyors info
+## Gyors infó
 
-| Mit | Hol |
-|-----|-----|
+| | |
+|------|-----|
 | **Java IP** | `play.topixity.hu` |
 | **Bedrock IP** | `br.topixity.hu:19132` |
 | **Webshop** | [shop.topixity.hu](https://shop.topixity.hu) |
@@ -247,13 +243,7 @@ hide:
 | **Panel** | [panel.topixity.hu](https://panel.topixity.hu) |
 
 <div class="tpx-banner" markdown>
-<span class="tpx-banner-icon">:material-lightbulb-on:</span>
+<span class="tpx-banner-icon">§</span>
 
-**Új vagy?** Kezdd a [Csatlakozás](kezdes/csatlakozas-java.md) oldallal! Ha kérdésed van, nézd meg a [GYIK-et](kezdes/gyik.md) vagy kérdezz **Discord**-on.
-</div>
-
----
-
-<div class="tpx-center" markdown>
-**Készítve :material-heart:{ .tpx-glow } -tel a Topixity Network-nek**
+**Új vagy?** Kezdd a [Csatlakozás](kezdes/csatlakozas-java.md) oldallal. Ha kérdésed van, nézd meg a [GYIK-et](kezdes/gyik.md) vagy kérdezz **Discord**-on.
 </div>
