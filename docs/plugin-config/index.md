@@ -12,13 +12,13 @@ Részletes leírás a fő plugin-okról és a konfigurációs paraméterekről.
 
     [:octicons-arrow-right-24: AxGraves](axgraves.md)
 
--   :material-teleport:{ .lg .middle } **BetterRTP**
+-   :material-teleport:{ .lg .middle } **RTP**
 
     ---
 
     Random teleport rendszer.
 
-    [:octicons-arrow-right-24: BetterRTP](betterrtp.md)
+    [:octicons-arrow-right-24: RTP](betterrtp.md)
 
 -   :material-sword-cross:{ .lg .middle } **PvPManager**
 

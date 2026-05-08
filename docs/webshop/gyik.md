@@ -27,7 +27,7 @@
 ??? question "Mit jelent a payout permission rendszer?"
     A `topixsmp.payout.<N>` permission alapján kapsz óránkénti bevételt. Bronze: $210, Golden: $225, Ultimate: $250 (alap $200). A LEGNAGYOBB N nyer (több permnél).
 
-??? question "Mi a BetterRTP?"
+??? question "Mi a RTP?"
     Random Teleport — `/rtp` paranccsal random helyre teleportálsz. Az ár és sugár **rangostól függ**:
 
     - Default: 5000 sugár, $400/teleport

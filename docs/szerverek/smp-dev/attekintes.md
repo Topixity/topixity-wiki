@@ -17,7 +17,7 @@
 | AuraSkills | RPG skill rendszer |
 | AxAuctions, AxGraves, AxRewards, AxShulkers | Artillex Studios paksli |
 | ExcellentShop | ChestShop + VirtualShop |
-| BetterRTP | Random teleport |
+| RTP | Random teleport |
 | BreweryX | Sörfőzés |
 | Geyser + Floodgate | Bedrock support |
 | Voicechat | Hang chat |

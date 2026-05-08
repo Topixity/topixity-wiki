@@ -45,7 +45,7 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - `/hat` — felveszed az itemet a fejedre
 - `/kittycannon` — lőj ki egy macskát ami robban (de nem sebez)
 
-### BetterRTP
+### RTP
 - Overworld: **nincs cooldown**, ár 100$, sugár **∞ (vagy szervermax)**
 - Nether: 15p cd, ár 750$, sugár 5000
 - **End RTP** unlocked! 1ó cd, 1500$, sugár 25000

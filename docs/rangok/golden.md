@@ -49,7 +49,7 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 - `/if create` / `/if delete` — ImageFrame kép létrehozás/törlés
 - `/fh` (FilteringHoppers) — szűrt hopperek
 
-### BetterRTP
+### RTP
 - Overworld: **5p cooldown**, ár 100$, sugár **20 000**
 - **Nether RTP** unlocked! 30p cd, 750$, sugár 2500
 

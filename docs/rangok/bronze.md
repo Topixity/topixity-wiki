@@ -42,7 +42,7 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - `/pvptoggle` — PvP be/ki
 - `/pets` — pet menü
 
-### BetterRTP
+### RTP
 - **400$ → 200$** ár
 - 5000 → **10 000** sugár
 - 10 perc cooldown
@@ -85,7 +85,7 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 
 ## Mit nem kap
 
-- :x: Nether/End BetterRTP (csak Golden+ kap)
+- :x: Nether/End RTP (csak Golden+ kap)
 - :x: Color chat (Golden+)
 - :x: /heal, /repair, /back, /workbench (Golden+)
 - :x: Saját particle effekt (Ultimate)

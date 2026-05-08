@@ -115,7 +115,7 @@ Csak a **home-ok közül vesznek el** (1 marad meg). Megmaradnak:
 | :white_check_mark: Levédett területek (Lands) | :x: Extra home-ok (csak 1 marad) |
 | :white_check_mark: EnderChest tartalom (sorszám visszaesik 3-ra) | :x: Rang prefix |
 | :white_check_mark: ChestShopok | :x: /heal, /repair, /back stb. |
-| :white_check_mark: AuctionHouse aukciók | :x: BetterRTP nether/end |
+| :white_check_mark: AuctionHouse aukciók | :x: RTP nether/end |
 | :white_check_mark: AuraSkills szint | :x: Szín chat (Golden+) |
 
 [:octicons-arrow-right-24: Részletes összehasonlítás](osszehasonlitas.md){ .md-button .md-button--primary }

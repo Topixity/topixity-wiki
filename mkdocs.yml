@@ -235,7 +235,7 @@ nav:
   - Plugin részletek:
       - plugin-config/index.md
       - AxGraves: plugin-config/axgraves.md
-      - BetterRTP: plugin-config/betterrtp.md
+      - RTP: plugin-config/rtp.md
       - PvPManager: plugin-config/pvpmanager.md
       - DailyQuests: plugin-config/dailyquests.md
       - Brewery: plugin-config/brewery.md

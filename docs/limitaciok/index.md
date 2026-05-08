@@ -56,7 +56,7 @@ A vanilla chunk loader exploit-ok automatikusan detektálva és letiltva vannak:
 | AxGraves despawn | 5p | 10p | 20p | **40p** |
 | ImageFrame térképek | 10 | 15 | 25 | **50** |
 | Periodikus payout | $200/h | $210/h | $225/h | **$250/h** |
-| BetterRTP sugár | 5000 | 10 000 | 20 000 | **∞** |
+| RTP sugár | 5000 | 10 000 | 20 000 | **∞** |
 
 ### EnderChest rate limit
 - **5 nyitás / 2 másodperc** (dupe exploit elleni védelem)

@@ -63,7 +63,7 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 | `/pets` | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | `/tutorial` | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-## BetterRTP
+## RTP
 
 | Funkció | Játékos | Bronze | Golden | Ultimate |
 |---------|:-------:|:------:|:------:|:--------:|
