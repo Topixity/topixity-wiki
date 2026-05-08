@@ -38,7 +38,7 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 |---------|:-------:|:------:|:------:|:--------:|
 | Periodikus payout (/h) | $200 | $210 | $225 | **$250** |
 | Daily reward (/h) | $250 + 2 XP üveg | + 1 vasrúd + 4 XP | + 2 vas + 1 dia + 6 XP | + 2 vas + 1 dia + 8 XP |
-| AxAuctions egyszerre | 1 (csak vásárlás) | 2 | 3 | **5** |
+| AxAuctions egyszerre | 0 (csak vásárlás) | 2 | 3 | **5** |
 | AxGraves db | 1 | 2 | 3 | **5** |
 | AxGraves despawn | 5 perc | 10 perc | 20 perc | **40 perc** |
 | AxGraves teleport | :x: | :x: | :x: | :white_check_mark: |

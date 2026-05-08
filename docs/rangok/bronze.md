@@ -55,7 +55,7 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - 10 perc despawn (alap 5 perc)
 
 ### AxAuctions
-- **2 db** aukció egyszerre (alap 1)
+- AxAuctions: 1 → **2 db** egyszerre
 - Aukció nyitás engedélyezve (alap default-on tiltva)
 
 ### AxRewards (Daily reward)

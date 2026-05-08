@@ -61,7 +61,7 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - Teleport a sírládához (`axgraves.tp`)
 
 ### AxAuctions
-- **5 db** aukció egyszerre
+- AxAuctions: 1 → **5 db** egyszerre
 
 ### AxRewards (Daily reward)
 - $250 + **2 vasrúd** + **1 gyémánt** + **8 XP üveg** / nap

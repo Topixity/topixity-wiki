@@ -62,7 +62,7 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 - **20 perc** despawn (1200s)
 
 ### AxAuctions
-- **3 db** aukció egyszerre
+- AxAuctions: 1 → **3 db** egyszerre
 
 ### AxShulkers
 - Globális használat (alap default csak PVP-n használhatja)
