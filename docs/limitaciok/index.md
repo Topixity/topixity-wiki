@@ -54,8 +54,6 @@ A vanilla chunk loader exploit-ok automatikusan detektálva és letiltva vannak:
 | AxAuctions egyszerre | 1 | 2 | 3 | **5** |
 | AxGraves (sírládák) | 1 | 2 | 3 | **5** |
 | AxGraves despawn | 5p | 10p | 20p | **40p** |
-| AngelChest védelem | — | 15p | 25p | **40p** |
-| AngelChest darab | — | 1 | 2 | **3** |
 | ImageFrame térképek | 10 | 15 | 25 | **50** |
 | Periodikus payout | $200/h | $210/h | $225/h | **$250/h** |
 | BetterRTP sugár | 5000 | 10 000 | 20 000 | **∞** |

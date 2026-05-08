@@ -17,7 +17,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 - /recipes, /pets
 - Brewery user
 - AutoTreeChop
-- $20 000 / $60 000 bónusz
+- $10 000 / $30 000 bónusz
 - $210/h payout
 
 [Bronze részletek](bronze.md){ .md-button }
@@ -35,7 +35,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 - /ec, /craft (díjmentes)
 - /nick, color chat
 - Nether RTP unlocked
-- $40 000 / $120 000 bónusz
+- $20 000 / $60 000 bónusz
 - $225/h payout
 
 [Golden részletek](golden.md){ .md-button }
@@ -54,7 +54,7 @@ A Topixity Network 4 vásárolható rangja az SMP/PVP szervereken. Mind a 4 kül
 - /pp, /slap, /near, /hat
 - End RTP, no cooldown
 - Bold + italic chat
-- $60 000 / $200 000 bónusz
+- $30 000 / $100 000 bónusz
 - $250/h payout
 
 [Ultimate részletek](ultimate.md){ .md-button }
@@ -117,7 +117,6 @@ Csak a **home-ok közül vesznek el** (1 marad meg). Megmaradnak:
 | :white_check_mark: ChestShopok | :x: /heal, /repair, /back stb. |
 | :white_check_mark: AuctionHouse aukciók | :x: BetterRTP nether/end |
 | :white_check_mark: AuraSkills szint | :x: Szín chat (Golden+) |
-| :white_check_mark: Pénz (balance) | :x: AngelChest extra perkek |
 
 [:octicons-arrow-right-24: Részletes összehasonlítás](osszehasonlitas.md){ .md-button .md-button--primary }
 [:material-shopping: Vásárlás](https://shop.topixity.hu){ .md-button }

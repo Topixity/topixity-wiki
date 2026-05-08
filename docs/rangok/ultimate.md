@@ -13,8 +13,8 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 
 | Időtartam | Bónusz |
 |-----------|--------|
-| 30 nap | **$60 000** instant az SMP-n |
-| 90 nap | **$200 000** instant az SMP-n |
+| 30 nap | **$30 000** instant az SMP-n |
+| 90 nap | **$100 000** instant az SMP-n |
 
 ## Perkek
 
@@ -53,7 +53,6 @@ A **csúcs rang**. Tartalmazza minden alacsonyabb rang összes jogosultságát +
 - Nether: 15p cd, ár 750$, sugár 5000
 - **End RTP** unlocked! 1ó cd, 1500$, sugár 25000
 
-### AngelChest
 - 10p → **40p** védelem
 - 15 perc után unlockolódik
 - Maximum **3 db** egyszerre

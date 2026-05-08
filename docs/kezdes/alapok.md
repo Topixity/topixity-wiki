@@ -36,10 +36,8 @@ Ez random helyre teleportál (alap 5000 blokk sugár, rangostól függően több
 
 Részletek: [Lands tutorial](../lands/tutorial.md)
 
-### Halálos láda (AxGraves + AngelChest)
 Amikor meghalsz, **az itemjeid egy különleges sírládába kerülnek** (nem szóródnak szét):
 - **AxGraves**: vizuális sírláda a halál helyén, despawn 5 perc (rangostól függően több)
-- **AngelChest**: extra védelem — más nem tudja kinyitni N percig
 
 !!! tip
     Ne aggódj: ha meghalsz, **menj vissza** és nyisd ki a sírládát. Az itemek nem vesznek el azonnal.

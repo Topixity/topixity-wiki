@@ -82,7 +82,7 @@ hide:
 - 4 sor EnderChest
 - 50 chestshop
 - /feed, /pets, /recipes
-- $20 000 instant bónusz
+- $10 000 instant bónusz
 
 [Részletek](rangok/bronze.md){ .md-button }
 </div>
@@ -97,7 +97,7 @@ hide:
 - /heal, /repair, /ec, /craft
 - Színes chat
 - Nether RTP unlocked
-- $40 000 instant bónusz
+- $20 000 instant bónusz
 
 [Részletek](rangok/golden.md){ .md-button }
 </div>
@@ -112,7 +112,7 @@ hide:
 - /back, /pp, /slap
 - Bold chat (&l) + format
 - End RTP, no cooldown
-- $60 000 instant bónusz
+- $30 000 instant bónusz
 
 [Részletek](rangok/ultimate.md){ .md-button }
 </div>
@@ -215,7 +215,6 @@ hide:
 
     ---
 
-    AxGraves, AngelChest, Brewery, BetterRTP, GSit, stb.
 
     [:octicons-arrow-right-24: Pluginok](plugin-config/index.md)
 

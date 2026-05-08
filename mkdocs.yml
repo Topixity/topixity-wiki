@@ -235,7 +235,6 @@ nav:
   - Plugin részletek:
       - plugin-config/index.md
       - AxGraves: plugin-config/axgraves.md
-      - AngelChest: plugin-config/angelchest.md
       - BetterRTP: plugin-config/betterrtp.md
       - PvPManager: plugin-config/pvpmanager.md
       - DailyQuests: plugin-config/dailyquests.md

@@ -13,8 +13,8 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 
 | Időtartam | Bónusz |
 |-----------|--------|
-| 30 nap | **$20 000** instant az SMP-n |
-| 90 nap | **$60 000** instant az SMP-n |
+| 30 nap | **$10 000** instant az SMP-n |
+| 90 nap | **$30 000** instant az SMP-n |
 
 ## Perkek
 
@@ -47,10 +47,8 @@ A **Bronze** a belépő szintű rang. Ideális kezdő játékosoknak akik első 
 - 5000 → **10 000** sugár
 - 10 perc cooldown
 
-### AngelChest (halál-láda)
 - 10p → **15p** védelem
 - 10 perc után unlockolódik
-- Maximum **1 db** AngelChest egyszerre
 
 ### AxGraves (sírláda)
 - **2 db** sírláda (alap 1 helyett)

@@ -13,8 +13,8 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 
 | Időtartam | Bónusz |
 |-----------|--------|
-| 30 nap | **$40 000** instant az SMP-n |
-| 90 nap | **$120 000** instant az SMP-n |
+| 30 nap | **$20 000** instant az SMP-n |
+| 90 nap | **$60 000** instant az SMP-n |
 
 ## Perkek
 
@@ -53,11 +53,9 @@ A **Golden** a középkategóriás rang. Aki tovább szeretne menni mint a Bronz
 - Overworld: **5p cooldown**, ár 100$, sugár **20 000**
 - **Nether RTP** unlocked! 30p cd, 750$, sugár 2500
 
-### AngelChest
 - 10p → **25p** védelem
 - 15 perc után unlockolódik
 - Maximum **2 db** egyszerre
-- **Teleport** AngelChest-hez (Ár: 2500, Cooldown: 15s)
 
 ### AxGraves
 - **3 db** sírláda

@@ -2,7 +2,6 @@
 
 Ezek a szabályok **a Universal szabályok mellett** érvényesek a SMP-DEV szerveren.
 
-## :material-numeric-1-box: AngelChest
 
 **Levédésen belül semmilyen úton/módon nem lehet elfedni angelchestet**, levédésen kívül viszont bejutási lehetőséget hagyva igen!
 

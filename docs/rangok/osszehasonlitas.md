@@ -42,9 +42,6 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 | AxGraves db | 1 | 2 | 3 | **5** |
 | AxGraves despawn | 5 perc | 10 perc | 20 perc | **40 perc** |
 | AxGraves teleport | :x: | :x: | :x: | :white_check_mark: |
-| AngelChest db | — | 1 | 2 | **3** |
-| AngelChest védelem | — | 15 perc | 25 perc | **40 perc** |
-| AngelChest teleport | :x: | :x: | :white_check_mark: ($2500) | :white_check_mark: ($2500) |
 
 ## Parancsok per rang
 
@@ -91,9 +88,9 @@ Egy nagy táblázat — minden rang összes funkciója egyben.
 
 | Rang | 30 nap | 90 nap | Eco bónusz |
 |------|--------|--------|-----------|
-| Bronze | **1 999 Ft** | **4 999 Ft** | $20k / $60k |
-| Golden | **3 999 Ft** | **9 999 Ft** | $40k / $120k |
-| Ultimate | **4 999 Ft** | **12 999 Ft** | $60k / $200k |
+| Bronze | **1 999 Ft** | **4 999 Ft** | $10k / $30k |
+| Golden | **3 999 Ft** | **9 999 Ft** | $20k / $60k |
+| Ultimate | **4 999 Ft** | **12 999 Ft** | $30k / $100k |
 | PVP | **1 999 Ft** | **4 999 Ft** | — |
 
 [:material-shopping: Vásárlás](https://shop.topixity.hu){ .md-button .md-button--primary }

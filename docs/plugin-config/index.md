@@ -12,14 +12,6 @@ Részletes leírás a fő plugin-okról és a konfigurációs paraméterekről.
 
     [:octicons-arrow-right-24: AxGraves](axgraves.md)
 
--   :material-treasure-chest:{ .lg .middle } **AngelChest**
-
-    ---
-
-    Death-protection chest.
-
-    [:octicons-arrow-right-24: AngelChest](angelchest.md)
-
 -   :material-teleport:{ .lg .middle } **BetterRTP**
 
     ---
