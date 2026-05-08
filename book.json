@@ -1,0 +1,13 @@
+{
+  "title": "Topixity Wiki",
+  "description": "A Topixity Network játékos wiki-je",
+  "language": "hu",
+  "author": "Topixity Network",
+  "links": {
+    "sidebar": {
+      "Webshop": "https://shop.topixity.hu",
+      "Discord": "https://dc.topixity.hu",
+      "Topixity.hu": "https://topixity.hu"
+    }
+  }
+}

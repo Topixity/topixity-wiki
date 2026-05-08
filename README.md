@@ -1,43 +1,29 @@
 # Topixity Wiki
 
-A Topixity Network játékos wiki forrása — [wiki.topixity.hu](https://wiki.topixity.hu).
+Üdv a **Topixity Network** játékos wiki-jében — minden, amit tudnod kell a játékhoz.
 
-## Architektúra
+## Gyors infó
 
-- **MkDocs Material** static site generator
-- HU nyelv, Topixity neon zöld branding
-- Hosting: topixity-local (port 8081) → topixity-vps (HTTPS reverse proxy) → Cloudflare
+| | |
+|---|---|
+| **Java IP** | `play.topixity.hu` |
+| **Bedrock IP** | `br.topixity.hu:19132` |
+| **Verzió** | 1.18.2 — 1.21.x |
+| **Webshop** | [shop.topixity.hu](https://shop.topixity.hu) |
+| **Discord** | [dc.topixity.hu](https://dc.topixity.hu) |
 
-## Helyi fejlesztés
+## Mit találsz itt?
 
-```bash
-git clone https://github.com/Topixity/topixity-wiki
-cd topixity-wiki
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/mkdocs serve  # http://127.0.0.1:8000
-```
+- **Csatlakozás** — Java és Bedrock útmutató
+- **Első belépés** — nLogin regisztráció
+- **Rangok** — VIP csomagok és előnyök
+- **Alapparancsok** — a leggyakoribb parancsok
+- **Lands** — területvédelem
+- **Shopok** — kereskedés a játékosok között
+- **Szabályzat** — fontos szabályok
 
-## Build
+## Új vagy?
 
-```bash
-.venv/bin/mkdocs build
-```
+Kezdd a [Csatlakozás](csatlakozas.md) oldallal, majd az [Első belépés](elso-belepes.md) útmutatóval.
 
-A statikus fájlok a `site/` mappába kerülnek.
-
-## Deploy (topixity-local)
-
-```bash
-sudo rsync -a --delete site/ /var/www/wiki.topixity.hu/html/
-```
-
-## Szerkezet
-
-- `docs/` — Markdown forrás
-- `docs/assets/` — CSS, képek
-- `mkdocs.yml` — config + navigáció
-
-## Hozzájárulás
-
-Pull request szívesen várt! Szerkeszd a `docs/` alatti `.md` fájlokat.
+Ha valami nem világos, nézd meg a [GYIK](gyik.md)-et vagy kérdezz **Discord**-on a `#help` csatornán.
