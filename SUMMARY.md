@@ -5,6 +5,7 @@
 * [Első belépés](elso-belepes.md)
 * [Rangok](rangok.md)
 * [Alapparancsok](parancsok.md)
+* [PVP — Custom Kit Zóna és parancsok](pvp-custom-kit.md)
 * [Lands (területvédelem)](lands.md)
 * [Shopok](shopok.md)
 * [AuraSkills](auraskills.md)
