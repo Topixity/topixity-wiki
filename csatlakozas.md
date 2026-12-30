@@ -45,6 +45,8 @@ Kösd össze a Discordodat a Minecraft-fiókoddal, és két dolgot kapsz:
 - **Védett belépés (2FA):** új helyről csak akkor lehet belépni a fiókodba, ha a Discordodon jóváhagyod. Hiába tudja valaki a jelszavad.
 - **Új jelszó, ha elfelejtenéd:** a Discordodon kért kóddal magad állíthatsz be újat (lásd 4. pont).
 
+{{ tx.note("tipp", "Az összekötött fiókod nem lophatják el a jelszavaddal", "<strong>Hiába tudja valaki a jelszavad:</strong> a Discordod kódja nélkül nem állíthat be új jelszót, nem választhatja le a Discordod, és másikat sem köthet a fiókodhoz. A 2FA-t hagyd bekapcsolva, így új helyről belépni sem tud.") }}
+
 {{ tx.note("tipp", "A 2FA magától bekapcsol", "Az összekötéssel együtt a kétlépcsős belépés is bekapcsol, külön teendőd nincs vele. Ha korábban már összekötötted a fiókod, <strong>nem kell újra</strong>.") }}
 
 ### Az összekötés lépései
