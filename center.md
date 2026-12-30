@@ -21,7 +21,7 @@
   ["**Toplisták**",       "Ki áll az élen a hálózaton"],
   ["**Eventek**",         "Mikor és mi jön legközelebb a szervereken — KOTH, parkour, ranked, UHC…"],
   ["**Játékosok**",       "Más játékosok nyilvános profilja"],
-  ["**Fiókom**",          "Jelszó, e-mail-cím, Discord-összekötés, kétlépcsős belépés (hitelesítő alkalmazással), rendeléseid"]
+  ["**Fiókom**",          "Jelszó, e-mail-cím, Discord-összekötés (a Discord-rangodhoz), a Center kétlépcsős belépése (hitelesítő alkalmazással), rendeléseid"]
 ]) }}
 
 ## Belépés
@@ -40,7 +40,7 @@
 
 {{ tx.note("figyelem", "Sosem kérjük a jelszavadat", "Csapattag <strong>soha</strong> nem kér tőled jelszót Discordon, chaten vagy privátban. A jelszavadat kizárólag a <code>center.topixity.hu</code> belépő oldalára írd be, és ellenőrizd a címsort.") }}
 
-Ha elfelejtetted: a belépő oldalon van **„Elfelejtetted a jelszavad?”** — e-mailben küld visszaállító linket. Ehhez kell, hogy legyen **megerősített** e-mail-cím a fiókodon; ezt a **Fiókom** alatt tudod megadni. Ha nincs, de a játékba még be tudsz lépni, használd a `/center` kódot; ha oda sem, a Discordos helyreállítás vagy egy ticket segít — lásd [Csatlakozás](csatlakozas.md).
+Ha elfelejtetted: a belépő oldalon van **„Elfelejtetted a jelszavad?”** — e-mailben küld visszaállító linket. Ehhez kell, hogy legyen **megerősített** e-mail-cím a fiókodon; ezt a **Fiókom** alatt tudod megadni. Ha nincs, de a játékba még be tudsz lépni, használd a `/center` kódot; ha oda sem, az összekötött Discordodon kért kóddal állíthatsz be új jelszót, vagy nyiss ticketet. Lásd: [Kezdő lépések](csatlakozas.md).
 
 ## Rangok
 

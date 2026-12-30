@@ -19,12 +19,12 @@
   ["Bedrock", "`br.topixity.hu` port `19132`",  "legfrissebb"]
 ]) }}
 
-Új vagy? Indulj a [Csatlakozás](csatlakozas.md) oldalon — regisztráció, bejelentkezés, Discord linkelés.
+Új vagy? Indulj a [Csatlakozás](csatlakozas.md) oldalon — regisztráció, bejelentkezés, Discord-összekötés és 2FA.
 
 ## Topixity
 
 {{ tx.cards([
-  ["Kezdés",  "Csatlakozás",   "csatlakozas.html",   "Java és Bedrock belépés, regisztráció, Discord-linkelés."],
+  ["Kezdés",  "Csatlakozás",   "csatlakozas.html",   "Java és Bedrock belépés, regisztráció, Discord-összekötés és 2FA."],
   ["Center",  "Topixity Center", "center.html",      "Rangok, coinok, statisztikák és a fiókod — egy helyen."],
   ["Szabályok", "Szabályzat",  "szabalyzat.html",    "Mi megengedett, mi nem, és mi jár érte."],
   ["Kérdések", "GYIK",         "gyik.html",          "A leggyakoribb kérdések egy helyen."]
