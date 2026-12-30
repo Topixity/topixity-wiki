@@ -83,7 +83,7 @@ A játékban, belépve állíthatod:
   ["/2fa off",    "Kikapcsolja: a belépéshez elég a jelszó"]
 ]) }}
 
-{{ tx.note("figyelem", "Kikapcsolva csak a jelszavad véd", "Az összekötés ilyenkor is megmarad: új jelszóhoz és leválasztáshoz továbbra is a Discordod kódja kell. Ha régebben kikapcsoltad a 2FA-t, az most is kikapcsolva van, a <code>/2fa newip</code> kapcsolja vissza.") }}
+{{ tx.note("figyelem", "Kikapcsolva csak a jelszavad véd", "Az összekötés ilyenkor is megmarad: új jelszóhoz és leválasztáshoz továbbra is a Discordod kódja kell, a Centerben is. Ha régebben kikapcsoltad a 2FA-t, az most is kikapcsolva van, a <code>/2fa newip</code> kapcsolja vissza.") }}
 
 Az otthoni IP-címed magától is változhat, például a router újraindítása után. Ilyenkor a bot újra megkérdez.
 
@@ -95,7 +95,7 @@ Az otthoni IP-címed magától is változhat, például a router újraindítása
 
 Leválasztás után a 2FA sem véd tovább. Ha a régi Discordodhoz már nem férsz hozzá, nyiss **ticketet** a Discord-szerverünkön.
 
-{{ tx.note("info", "Összekötni a játékban kell", "A <a href='center.html'>Centerben</a> a Fiókom lapon látod az összekötött Discordodat, de összekötni a játékban, a <code>/link</code> paranccsal tudod. A belépésed védelmét és a Discord-rangodat is ez adja.") }}
+{{ tx.note("info", "Összekötni a játékban kell", "A <a href='center.html'>Centerben</a> a Fiókom lapon látod az összekötött Discordodat, de összekötni a játékban, a <code>/link</code> paranccsal tudod. Összekötött fióknál a Center is kódot kér új eszközről, új jelszóhoz és az e-mail-címhez. A belépésed védelmét és a Discord-rangodat is ez adja.") }}
 
 ## 4. Elfelejtett jelszó
 
@@ -124,11 +124,11 @@ A kódot ugyanott kéred, ahol az összekötéshez: a `🔗｜összekötés` szo
 
 ### A Centeren
 
-Böngészőből is át tudod írni: lépj be a [Centerbe](center.md) a Minecraft-neveddel és a jelenlegi jelszavaddal, majd **Fiókom → Jelszó**.
+Böngészőből is át tudod írni: lépj be a [Centerbe](center.md) a Minecraft-neveddel és a jelenlegi jelszavaddal, majd **Fiókom → Jelszó**. Az új jelszó itt is **8-32 karakter**, és ha össze van kötve a Discordod, egy ugyanott kért kód is kell hozzá.
 
 {{ tx.note("tipp", "Egy jelszavad van", "A Centerben beállított új jelszó a <strong>játékban is</strong> azonnal érvényes — ugyanaz a fiók. Nem kell külön regisztrálni a Centerbe.") }}
 
-{{ tx.note("info", "Belépés a Centerbe jelszó nélkül", "Ha a játékban vagy, írd be: <code>/center</code>. Kapsz egy <strong>egyszer használható belépőkódot</strong>, amivel a Center <strong>Kód a játékból</strong> belépésén jelszó nélkül bejutsz — onnan a jelszavadat is átírhatod.") }}
+{{ tx.note("info", "Belépés a Centerbe jelszó nélkül", "Ha a játékban vagy, írd be: <code>/center</code>. Kapsz egy <strong>egyszer használható belépőkódot</strong>, amivel a Center <strong>Kód a játékból</strong> belépésén jelszó nélkül bejutsz.") }}
 
 Mikor érdemes lecserélni:
 

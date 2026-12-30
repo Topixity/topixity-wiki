@@ -34,13 +34,21 @@
 
 {{ tx.note("tipp", "Belépés jelszó nélkül", "Ha épp a szerveren vagy, írd be a játékban: <code>/center</code>. Egyszer használható <strong>belépőkódot</strong> kapsz — a belépő oldalon a <strong>Kód a játékból</strong> gombbal jelszó nélkül bejutsz vele.") }}
 
-**Jelszót is itt tudsz változtatni:** belépés után **Fiókom → Jelszó**. Nem kell hozzá se parancs, se ticket.
+### Ha össze van kötve a Discordod
+
+Új eszközről a jelszavad után a Center egy **hatjegyű kódot** is kér. Kódot az összekötött Discord-fiókoddal kérhetsz a `🔗｜összekötés` szobában vagy a `/kod` paranccsal. Utána azon az eszközön elég a jelszavad. Ha a játékban `/2fa off`-ra állítottad a 2FA-t, vagy hitelesítő alkalmazást használsz, a belépéshez nem kell Discord-kód.
+
+Kód kell **mindig** ezekhez, kikapcsolt 2FA mellett is: új jelszó, az e-mail-cím megadása, cseréje vagy levétele, és a hitelesítő alkalmazás bekapcsolása. Így aki csak a jelszavadat tudja, ezeket nem írhatja át.
+
+{{ tx.note("figyelem", "A kódot ne add oda senkinek", "Csapattag <strong>soha</strong> nem kéri el. Ha nincs összekötve a Discordod, a fiókodat csak a jelszavad védi: összekötni a játékban, a <code>/link</code> paranccsal tudod.") }}
+
+**Jelszót is itt tudsz változtatni:** belépés után **Fiókom → Jelszó**. Az új jelszó **8-32 karakter**, és összekötött fióknál a Discordod kódja is kell hozzá.
 
 {{ tx.note("tipp", "Ugyanaz a jelszó", "Ha a Centerben megváltoztatod a jelszavadat, az a <strong>játékban is</strong> megváltozik — egy fiókod van, nem kettő.") }}
 
 {{ tx.note("figyelem", "Sosem kérjük a jelszavadat", "Csapattag <strong>soha</strong> nem kér tőled jelszót Discordon, chaten vagy privátban. A jelszavadat kizárólag a <code>center.topixity.hu</code> belépő oldalára írd be, és ellenőrizd a címsort.") }}
 
-Ha elfelejtetted: a belépő oldalon van **„Elfelejtetted a jelszavad?”** — e-mailben küld visszaállító linket. Ehhez kell, hogy legyen **megerősített** e-mail-cím a fiókodon; ezt a **Fiókom** alatt tudod megadni. Ha nincs, de a játékba még be tudsz lépni, használd a `/center` kódot; ha oda sem, az összekötött Discordodon kért kóddal állíthatsz be új jelszót, vagy nyiss ticketet. Lásd: [Kezdő lépések](csatlakozas.md).
+Ha elfelejtetted: a belépő oldalon van **„Elfelejtetted a jelszavad?”** — e-mailben küld visszaállító linket. Ehhez kell, hogy legyen **megerősített** e-mail-cím a fiókodon; ezt a **Fiókom** alatt tudod megadni. Ha össze van kötve a Discordod, a link mellé a kódja is kell. Ha nincs e-mail-címed, de a játékba még be tudsz lépni, használd a `/center` kódot; ha oda sem, az összekötött Discordodon kért kóddal állíthatsz be új jelszót, vagy nyiss ticketet. Lásd: [Kezdő lépések](csatlakozas.md).
 
 ## Rangok
 
