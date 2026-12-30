@@ -95,7 +95,7 @@ Az otthoni IP-címed magától is változhat, például a router újraindítása
 
 Leválasztás után a 2FA sem véd tovább. Ha a régi Discordodhoz már nem férsz hozzá, nyiss **ticketet** a Discord-szerverünkön.
 
-{{ tx.note("info", "A Center összekötése külön dolog", "A <a href='center.html'>Centerben</a> a Fiókom lapon is összekötheted a Discordodat: oda jönnek az eseményekre kért <strong>emlékeztetők</strong>. A játékbeli belépésedet az nem védi, és a Discord-rangodat sem az adja. Mindkettőhöz a <code>/link</code> kell.") }}
+{{ tx.note("info", "Összekötni a játékban kell", "A <a href='center.html'>Centerben</a> a Fiókom lapon látod az összekötött Discordodat, de összekötni a játékban, a <code>/link</code> paranccsal tudod. A belépésed védelmét és a Discord-rangodat is ez adja.") }}
 
 ## 4. Elfelejtett jelszó
 
