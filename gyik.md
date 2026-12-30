@@ -1,87 +1,43 @@
+{% import "/_lib/tx.md" as tx %}
+
 # GYIK — Gyakori kérdések
 
 ## Csatlakozás
 
-**Milyen Java verzió kell?**  
-1.18.2 — 1.21.x bármelyik. ViaVersion fordít, így nincs verzió-zár.
-
-**Mobilról / konzolról is megy?**  
-Igen — Bedrock IP: `br.topixity.hu:19132`. Geyser fordít Java backendre.
-
-**Cracked klienssel csatlakozhatok?**  
-Igen, de **regisztrálnod kell** nLogin-nal (lásd: [Első belépés](elso-belepes.md)). Premium fiók esetén automatikus.
+{{ tx.faq([
+  ["Milyen Java verzió kell?", "1.20.4 vagy újabb. Régebbi verzióval nem tudsz fellépni."],
+  ["Mobilról / konzolról (Bedrock) is megy?", "Igen — Bedrock cím: <code>br.topixity.hu:19132</code>."],
+  ["Cracked klienssel csatlakozhatok?", "Igen, de <strong>regisztrálnod kell</strong> — prémium fiókkal is, minden belépésnél jelszóval lépsz be <em>(lásd: <a href='csatlakozas.html'>Kezdő lépések</a>)</em>."],
+  ["Hány fiókkal lehetek fent egyszerre?", "Egy IP-címről legfeljebb <strong>4</strong> fiók lehet fent egyszerre a hálózaton."]
+]) }}
 
 ## Fizetés
 
-**Hogyan vásárolhatok rangot?**  
-A [shop.topixity.hu](https://shop.topixity.hu)-n. Bankkártya, PayPal, SMS.
-
-**Mennyi idő alatt aktiválódik a rang?**  
-~30 másodperc. Ha nem érkezik meg 5 percen belül, Discord ticket.
-
-**Visszafizetés van?**  
-Nincs. A vásárlás virtuális javakra szól, így a digitális termékek visszavásárlási joga nem alkalmazható (Hungarian fogyasztóvédelmi törvény).
-
-**Lejár a rang?**  
-Igen, **30 nap** után. Hosszabbítani a webshopban tudod.
-
-## Játék
-
-**Hol van a spawn?**  
-`/spawn` paranccsal bárhonnan oda jutsz.
-
-**Hogy védjem le a házam?**  
-Lands plugin — `/lands create <név>`. Bővebben: [Lands](lands.md).
-
-**Mit jelent a `chunk` szó?**  
-16×16 blokk-os terület (függőlegesen Y=-64–320). A Lands chunk-onként véd.
-
-**Hogy keressek pénzt?**  
-- Daily quest: `/quests`
-- Daily reward: `/reward`
-- VirtualShop eladás: `/vshop`
-- Játékos shop / AH eladás: `/shop` `/ah`
-- Mob farming, mining
-
-**Tudok teleportálni más szerverre (PVP, SMP)?**  
-Igen, a hub-on válassz portalt vagy `/server <név>` paranccsal.
+{{ tx.faq([
+  ["Hogyan vásárolhatok rangot?", "A <a href='https://center.topixity.hu'>center.topixity.hu</a>-n keresztül, <strong>bankkártyával</strong>."],
+  ["Mennyi idő alatt aktiválódik a rang?", "A kézbesítés automatikus, jellemzően néhány percen belül. Egyes termékekhez a szerveren kell lenned — ilyenkor a következő belépésedkor érkezik. Az állapotát a Centerben, a <strong>Fiókom → Rendeléseid</strong> alatt látod. Ha ott is elakadt, nyiss Discord ticket-et."],
+  ["Visszafizetés van?", "Digitális termékről van szó: ha fizetés előtt kéred az azonnali teljesítést, a kézbesítéssel elveszted a 14 napos elállási jogot. A részleteket a Center <a href='https://center.topixity.hu/aszf'>ÁSZF</a>-je írja le."],
+  ["Lejár a rang?", "Igen — <strong>30 napos</strong> és <strong>90 napos</strong> rangok vannak, a lejárat a vásárlástól számít, akkor is, ha közben nem játszol. A játékban a <code>/rang</code> megmutatja, meddig él a tiéd. Hosszabbítani a <a href='https://center.topixity.hu/rangok'>Centerben</a> tudod."],
+  ["Mit ad a rang?", "Szerverenként mást — az összefoglaló a <a href='center.html'>Center</a> oldalon, a PVP-s részletek a <a href='szerver/pvp/index.html'>PVP</a> oldalon, a teljes összehasonlítás a <a href='https://center.topixity.hu/rangok'>Centerben</a>."]
+]) }}
 
 ## Account
 
-**Elfelejtettem a jelszavam.**  
-Discord ticket — csak Discord-linkelt fiók esetén tudunk segíteni.
-
-**Át tudom adni / eladni a fiókom?**  
-Nem — szabályzat szerint tilos.
-
-**Hogyan linkeljem a Discord-om?**  
-`/discord link` ingame, majd `/link <kód>` Discord-on. Lásd: [Discord](discord.md).
+{{ tx.faq([
+  ["Elfelejtettem a jelszavam.", "Ha van Discord-linkelésed, magad is meg tudod oldani: a <strong>bejelentkezési képernyőn</strong> írd be a <code>/discord recover</code> parancsot — nem kell hozzá belépned. A linkelt Discord-fiókod DM-ébe érkezik egy megerősítő üzenet a Tx-2FA bottól, és jóváhagyás után a rendszer új jelszót generál. Ha van megerősített e-mail-címed a Centerben, a Center belépő oldalán az <strong>Elfelejtetted a jelszavad?</strong> linkkel is újat kérhetsz. Ha egyik sincs, nyiss Discord ticket-et. <em>(Részletek: <a href='csatlakozas.html'>Csatlakozás</a>.)</em>"],
+  ["Át tudom adni / eladni a fiókom?", "Nem — a <a href='szabalyzat.html'>Szabályzat</a> szerint a fiók megosztása vagy értékesítése tilos."],
+  ["Hogyan linkeljem a Discord-om?", "A játékban írd be <code>/discord add</code>-et, majd a kapott kódot a Discord-on a <strong>Tx-2FA#0316</strong> botnak DM-ben, <strong>VAGY</strong> a <code>#📜｜commands</code> csatornán: <code>/link &lt;kód&gt;</code>. Egy Discordhoz legfeljebb 3 Minecraft-fiók köthető. Részletek: <a href='csatlakozas.html'>Kezdő lépések</a>."]
+]) }}
 
 ## Hibák / problémák
 
-**„Kicked: Connection lost"**  
-Hálózati hiba. Próbáld újra. Ha állandó, Discord `#help`.
+{{ tx.faq([
+  ["„Kicked: Connection lost”", "Hálózati hiba — próbáld újra. Ha tartósan jelentkezik, nyiss Discord ticket-et."],
+  ["Lag, magas ping", "A pinged a <strong>scoreboardon</strong> (jobb oldalt) láthatod, automatikusan frissül. Ha tartósan 60 ms feletti, valószínűleg a saját hálózatoddal van probléma. Ha minden játékosnak lag-os, jelezzd a staffnak Discord-on."],
+  ["Eltűnt egy itemem, mit tegyek?", "Nyiss Discord ticket-et — a logokat átnézzük, és igyekszünk pótolni a tárgyat. <em>(Megjegyzés: nem minden eset visszanyerhető — pl. lavás halál, despawn — de a szándékos hibákat / bugokat orvosoljuk.)</em>"]
+]) }}
 
-**Lag, magas ping**  
-TPS info: `/ping`. Ha 60ms+ tartós, lehet a hálózatod / VPN. Ha mindenkinek lag, staff-fal jelezd.
-
-**Eltűnt egy item, mit tegyek?**  
-Discord ticket — log alapján kivizsgáljuk (de garantálni nem tudjuk).
-
-**Valaki griefelt / scam-elt.**  
-Discord `#bug` vagy ticket — ha védett volt a területed, rollback-elhetjük.
-
-## Általános
-
-**Van Topixity YouTube / TikTok?**  
-Igen, lásd a Discord információs csatornáit.
-
-**Hogyan lehetek staff?**  
-Időszakosan nyitott jelentkezés. Discord-on figyeld a `#hirdetes`-t.
-
-**Új vagyok, mit csináljak először?**  
-1. Regisztrálj (`/register <jelszó> <jelszó>`)
-2. `/spawn` → körülnéz
-3. `/rtp` → távolabbi területre teleport
-4. Építsd a házad, védd le `/lands create`
-5. Csatlakozz Discord-hoz, linkeld a fiókod
+<!-- JAVÍTVA 2026-12-01 (audit): IP-limit = proxy Topixity-Core ip-limit.properties max-per-ip=4; nLogin autologin.premium
+     és session KI (minden belépés jelszavas); Discord account.limit 3 (nlogin/premium/2fa/discord.yml); kézbesítés és
+     elállás = Center ÁSZF 10.1 / 11.2; /rang = Topixity-Core (rang + lejárat). A „~30 másodperc” állítás nem mérhető,
+     ezért az ÁSZF szövege váltotta. A #ticket csatornanév nem ellenőrizhető (Discord) — kivéve. -->

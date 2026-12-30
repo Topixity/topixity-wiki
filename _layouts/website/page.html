@@ -1,0 +1,185 @@
+{### Topixity Wiki — „Papagáj” téma (világos/sötét), élesítve 2026-12-01.
+    Adatok: book.json → config.variables.tx. Stílus/szkript: styles/tema/.
+    Az oldalszámokat a sablon számolja a SUMMARY-ből; a keresőt (styles/tema/kereso.json)
+    és a cache-frissítést az inject-darkmode.js írja minden build után. ###}
+{%- import "website/ikonok.html" as i -%}
+{%- set tx = config.variables.tx -%}
+{%- set A = ("styles/tema/wiki.css"|resolveFile).replace("wiki.css", "") -%}
+{%- set HOME = "README.md"|resolveFile -%}
+{%- set p = file.path.split("/") -%}
+{%- set skey = p[1] if (p[0] == "szerver" and p.length > 2) else "" -%}
+{%- set cur = tx.szerverMap[skey] if skey else none -%}
+{%- set isHome = (file.path == "README.md") -%}
+{%- macro cnt(arts) -%}{%- for a in arts -%}{%- if a.path -%}x{%- endif -%}{{ cnt(a.articles) }}{%- endfor -%}{%- endmacro -%}
+{%- macro oldalszam(s) -%}{%- for part in summary.parts -%}{%- for a in part.articles -%}{%- if a.path == s.utvonal -%}{%- set c -%}{{ cnt(a.articles) }}{%- endset -%}{{ (c|trim|length) + 1 }}{%- endif -%}{%- endfor -%}{%- endfor -%}{%- endmacro -%}
+{%- macro tree(arts) -%}
+  {%- for a in arts -%}
+    {%- if a.path -%}
+      <a class="it{% if a.path == file.path %} on{% endif %}" href="{{ a.path|resolveFile }}">{{ a.title }}</a>
+      {%- if a.articles.length > 0 %}<div class="sub">{{ tree(a.articles) }}</div>{% endif -%}
+    {%- else -%}
+      <div class="gh">{{ a.title }}</div>{{ tree(a.articles) }}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endmacro -%}
+{%- macro svlink(s, cls) -%}
+  <a class="{{ cls }}{% if cur and cur.kulcs == s.kulcs %} on{% endif %}" style="--c:{{ s.szin }};--cd:{{ s.szinSotet }}" href="{{ s.utvonal|resolveFile }}">
+    <span class="pl"><img class="{% if s.px %}px{% endif %}" src="{{ A }}{{ s.kep }}" alt=""></span>
+    <span class="tx"><b>{{ s.nev }}</b><small>{{ oldalszam(s) }} oldal</small></span>
+  </a>
+{%- endmacro -%}
+{%- macro homelink() -%}
+  <a class="it fo{% if isHome %} on{% endif %}" href="{{ HOME }}">{{ i.ic("house", 17) }}Főoldal</a>
+  <a class="it rule{% if file.path == tx.szabalyUtvonal %} on{% endif %}" href="{{ tx.szabalyUtvonal|resolveFile }}">{{ i.ic("scroll-text", 17) }}Szabályzat</a>
+  {%- for part in summary.parts %}{% if part.title == "Tudnivalók" %}
+  {%- set hit %}{% for a in part.articles %}{% if a.path == file.path %}x{% endif %}{% endfor %}{% endset %}
+  <details class="info"{% if hit|trim %} open{% endif %}>
+    <summary class="it">{{ i.ic("book-open", 17) }}Tudnivalók{{ i.ic("chevron-down", 16) }}</summary>
+    <div class="info-in">{% for a in part.articles %}<a class="it{% if a.path == file.path %} on{% endif %}" href="{{ a.path|resolveFile }}">{{ a.title }}</a>{% endfor %}</div>
+  </details>
+  {%- endif %}{% endfor %}
+{%- endmacro -%}
+{%- macro part_links(part) -%}
+  {%- if part.title %}<div class="gh">{{ part.title }}</div>{% endif %}
+  {%- for a in part.articles %}{% if a.path != "README.md" and a.path != tx.szabalyUtvonal %}<a class="it{% if a.path == file.path %} on{% endif %}" href="{{ a.path|resolveFile }}">{{ a.title }}</a>{% endif %}{% endfor %}
+{%- endmacro -%}
+{%- macro globalnav() -%}
+  {{ homelink() }}
+  {%- for part in summary.parts %}
+    {%- if part.title == "Szerverek" %}
+      <div class="gh">Szerverek</div>
+      <div class="svl">{%- for s in tx.szerverek %}{% if not s.hamarosan %}{{ svlink(s, "swo") }}{% endif %}{% endfor %}</div>
+    {%- elif part.title != "Tudnivalók" %}{{ part_links(part) }}{%- endif %}
+  {%- endfor %}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>{% if isHome %}Topixity Wiki{% else %}{{ page.title }} · Topixity Wiki{% endif %}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="{{ page.description }}">
+<script>(function(){try{var m=location.search.match(/[?&]tema=(light|dark)/);if(m)localStorage.setItem("txw-tema",m[1]);var t=localStorage.getItem("txw-tema");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ A }}wiki.css?v=0">
+<link rel="icon" type="image/png" href="{{ A }}topixity-logo.png">
+</head>
+<body class="{% if isHome %}is-home{% endif %}{% if cur %} is-szerver{% endif %}" data-root="{{ A }}" {% if cur %}style="--c:{{ cur.szin }};--cd:{{ cur.szinSotet }}"{% endif %}>
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<header class="top">
+  <a class="brand" href="{{ HOME }}"><img src="{{ A }}topixity-logo.png" alt="" width="30" height="30">Topixity <span>Wiki</span></a>
+  <nav class="nav" aria-label="Fő menü">
+    {%- for n in tx.fomenu %}
+    <a class="{% if (n.utvonal == file.path) or (n.kulcs == 'szerverek' and (cur or isHome)) %}on{% endif %}" href="{{ n.utvonal|resolveFile }}">{{ n.cim }}</a>
+    {%- endfor %}
+  </nav>
+  <button class="sbox" type="button" data-kereso>{{ i.ic("search", 17) }}<span>Keresés a wikiben</span><kbd>Ctrl K</kbd></button>
+  <div class="tools">
+    <button class="ib only-m" type="button" data-kereso aria-label="Keresés">{{ i.ic("search", 21) }}</button>
+    <button class="ib" type="button" data-tema aria-label="Világos vagy sötét mód"><span class="sun">{{ i.ic("sun", 20) }}</span><span class="moon">{{ i.ic("moon", 20) }}</span></button>
+    <button class="ib only-m" type="button" data-menu aria-label="Menü" aria-expanded="false">{{ i.ic("menu", 22) }}</button>
+  </div>
+</header>
+
+{%- if isHome %}
+<main id="tartalom" class="home">
+  <section class="hero">
+    <div class="hero-t">
+      <h1>Új vagy a Topixityn?</h1>
+      <p>Három lépés, és indulhatsz. Utána itt találsz mindent a szerverekről.</p>
+      <ol class="steps">
+        {%- for s in tx.lepesek %}
+        <li><a href="{{ s.utvonal|resolveFile }}"><b class="n">{{ loop.index }}</b><span><strong>{{ s.cim }}</strong><small>{{ s.leiras }}</small></span></a></li>
+        {%- endfor %}
+      </ol>
+    </div>
+    <div class="mascot" aria-hidden="true"><p class="bub">Szia, Papagáj vagyok! Ha elakadsz, keress rá, vagy kérdezz a Discordon.</p><img src="{{ A }}papagaj.png" alt=""></div>
+  </section>
+
+  <section class="blk" id="szerverek">
+    <div class="sh"><h2>Szerverek</h2><span>Minden szervernek saját oldalfája van</span></div>
+    <div class="svgrid">
+      {%- for s in tx.szerverek %}
+      <a class="sv{% if s.hamarosan %} soon{% endif %}" style="--c:{{ s.szin }};--cd:{{ s.szinSotet }}" href="{{ s.utvonal|resolveFile if not s.hamarosan else '#' }}">
+        <span class="pl"><img class="{% if s.px %}px{% endif %}" src="{{ A }}{{ s.kep }}" alt=""></span>
+        <span class="tx"><b>{{ s.nev }}</b><small>{{ s.leiras }}</small><em>{% if s.hamarosan %}Hamarosan{% else %}{{ oldalszam(s) }} oldal{% endif %}</em></span>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="blk two">
+    <div class="rules">
+      <div class="rh">{{ i.ic("scroll-text", 22) }}<h2>Szabályzat</h2></div>
+      <p class="in">Minden szerveren {{ tx.alapszabalyok }} alapszabály érvényes, és a szervereknek lehetnek saját kiegészítő szabályai. Játék előtt olvasd el az egészet: a nem tudás nem mentesít.</p>
+      <a class="cta" href="{{ tx.szabalyUtvonal|resolveFile }}">Szabályzat elolvasása {{ i.ic("chevron-right", 16) }}</a>
+    </div>
+    <div class="pop">
+      <h2>Hasznos linkek</h2>
+      <a class="ext" href="{{ tx.linkek.discord }}" target="_blank" rel="noopener">{{ i.ic("message-circle", 18) }}Discord<small>{{ tx.linkek.discord|replace("https://", "") }}</small></a>
+      <a class="ext" href="{{ tx.linkek.site }}" target="_blank" rel="noopener">{{ i.ic("house", 18) }}Topixity.hu<small>{{ tx.linkek.site|replace("https://", "") }}</small></a>
+      <a class="ext" href="{{ tx.linkek.center }}" target="_blank" rel="noopener">{{ i.ic("store", 18) }}Center<small>{{ tx.linkek.center|replace("https://", "") }}</small></a>
+      <h2 class="mt">Tudnivalók</h2>
+      {%- for n in tx.tudnivalok %}
+      <a href="{{ n.utvonal|resolveFile }}" style="--c:var(--mu)"><i></i>{{ n.cim }}</a>
+      {%- endfor %}
+    </div>
+  </section>
+</main>
+<aside class="side only-drawer" data-side><div class="side-in"><div class="side-m"><b>Menü</b><button class="ib" type="button" data-menu aria-label="Menü bezárása">{{ i.ic("x", 22) }}</button></div>{{ globalnav() }}</div></aside>
+{%- else %}
+<div class="lay">
+  <aside class="side" data-side>
+    <div class="side-in">
+      <div class="side-m"><b>Menü</b><button class="ib" type="button" data-menu aria-label="Menü bezárása">{{ i.ic("x", 22) }}</button></div>
+      {%- if cur %}
+        {{ homelink() }}
+        <div class="swl">Szerver</div>
+        <details class="sw">
+          <summary><span class="pl"><img class="{% if cur.px %}px{% endif %}" src="{{ A }}{{ cur.kep }}" alt=""></span><span class="tx"><b>{{ cur.nev }}</b><small>{{ oldalszam(cur) }} oldal</small></span>{{ i.ic("chevron-down", 18) }}</summary>
+          <div class="swm">
+            {%- for s in tx.szerverek %}{% if not s.hamarosan %}{{ svlink(s, "swo") }}{% endif %}{% endfor %}
+          </div>
+        </details>
+        <a class="it{% if cur.utvonal == file.path %} on{% endif %}" href="{{ cur.utvonal|resolveFile }}">Áttekintés</a>
+        {%- for part in summary.parts %}{% for a in part.articles %}{% if a.path == cur.utvonal %}{{ tree(a.articles) }}{% endif %}{% endfor %}{% endfor %}
+
+      {%- else %}{{ globalnav() }}{%- endif %}
+    </div>
+  </aside>
+  <main id="tartalom" class="doc">
+    <nav class="crumb" aria-label="Morzsa">
+      <a href="{{ HOME }}">Főoldal</a>
+      {%- if cur %}{{ i.ic("chevron-right", 14) }}<a href="{{ cur.utvonal|resolveFile }}">{{ cur.nev }}</a>{% endif %}
+      {%- if not (cur and cur.utvonal == file.path) %}{{ i.ic("chevron-right", 14) }}<span>{{ page.title }}</span>{% endif %}
+    </nav>
+    {%- if cur and cur.utvonal == file.path %}
+    <div class="svhead"><span class="pl"><img class="{% if cur.px %}px{% endif %}" src="{{ A }}{{ cur.kep }}" alt=""></span><div><small>{{ cur.leiras }}</small><em>{{ oldalszam(cur) }} oldal ezen a szerveren</em></div></div>
+    {%- endif %}
+    <article class="md">{{ page.content|safe }}</article>
+    <nav class="pn">
+      {%- if page.previous and page.previous.path %}<a class="prev" href="{{ page.previous.path|resolveFile }}"><small>Előző</small><b>{{ page.previous.title }}</b></a>{% else %}<span></span>{% endif %}
+      {%- if page.next and page.next.path %}<a class="next" href="{{ page.next.path|resolveFile }}"><small>Következő</small><b>{{ page.next.title }}</b></a>{% endif %}
+    </nav>
+  </main>
+  <aside class="toc" data-toc aria-label="Ezen az oldalon"></aside>
+</div>
+{%- endif %}
+
+<footer class="foot">
+  <div><img src="{{ A }}topixity-logo.png" alt="" width="22" height="22"><b>Topixity Wiki</b></div>
+  <nav>
+    <a href="{{ tx.linkek.site }}">topixity.hu</a><a href="{{ tx.linkek.center }}">Center</a><a href="{{ tx.linkek.discord }}">Discord</a>
+  </nav>
+</footer>
+
+<div class="srch" data-srch hidden>
+  <div class="srch-box" role="dialog" aria-modal="true" aria-label="Keresés">
+    <div class="srch-in">{{ i.ic("search", 19) }}<input type="search" placeholder="Pl. klán, levédés, kit" autocomplete="off" data-q><button class="ib" type="button" data-srch-close aria-label="Bezárás">{{ i.ic("x", 20) }}</button></div>
+    <div class="srch-res" data-res></div>
+  </div>
+</div>
+<script src="{{ A }}wiki.js?v=0" defer></script>
+</body>
+</html>

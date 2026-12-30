@@ -1,0 +1,19 @@
+{
+  "name": "topixity-wiki-honkit",
+  "version": "1.0.0",
+  "description": "Topixity Network játékos wiki",
+  "scripts": {
+    "build": "honkit build && node inject-darkmode.js",
+    "serve": "serve _book -l ${SERVER_PORT:-8082}",
+    "watch": "node watch.js",
+    "start": "npm run build && concurrently -k -n watch,serve -c yellow,cyan \"npm run watch\" \"npm run serve\""
+  },
+  "author": "Topixity Network",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "concurrently": "^9.1.0",
+    "honkit": "^6.1.7",
+    "serve": "^14.2.6"
+  }
+}

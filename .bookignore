@@ -1,0 +1,48 @@
+# Amit a HonKit NE másoljon a _book/-ba, tehát ne is szolgáljon ki.
+#
+# A `_` prefix csak annyit ér el, hogy a fájl nem lesz OLDAL — assetként
+# viszont bemásolódik, és a wiki.topixity.hu-n publikusan letölthető lesz.
+# Mérve: az éles wikin ma a watch.js, a package.json és az inject-darkmode.js
+# mind HTTP 200-zal jön. A belső jegyzetek (volume-útvonalak, nginx-config,
+# lezáratlan ellentmondások) végképp nem valók a játékosok elé.
+
+# build- és futtatókörnyezet
+watch.js
+inject-darkmode.js
+package.json
+package-lock.json
+node_modules/
+.npm/
+
+# a csomag belső dokumentációja
+_MIGRACIO.md
+_TISZTAZANDO.md
+_ATDOLGOZASI-SZABVANY.md
+_ellenorzes.py
+
+# makró-forrás és oldal-vázak: a build már beépítette őket, nyersen
+# semmit nem adnak az olvasónak
+_lib/
+_sablonok/
+
+# szerkesztési maradékok
+*.bak
+*.bak.*
+_tools/
+styles/_tx-rework.css
+
+# A rework előtti oldalak. Nem törölve, csak félretéve — ha valami kimaradt
+# az átdolgozásból, itt van egy karnyújtásnyira. A régi URL-eket az
+# inject-darkmode.js REDIRECTS blokkja szolgálja ki, nem ezek a fájlok.
+_legacy-smp/
+_legacy-pvp/
+_legacy-root/
+
+# Pelican szerver-archívumok. A panel „Archive" funkciója a volume GYÖKERÉBE
+# írja őket, a HonKit pedig assetként bemásolja a _book/-ba — így egy 54 MB-os
+# teljes szerver-archívum publikusan letölthető lett a wikiről (HTTP 200,
+# mérve 2026-08-28-án). Maga az archívum marad, csak kiszolgálni nem szabad.
+archive-*.tar.gz
+*.tar.gz
+*.zip
+
