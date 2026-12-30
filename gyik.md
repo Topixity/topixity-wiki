@@ -24,9 +24,11 @@
 ## Account
 
 {{ tx.faq([
-  ["Elfelejtettem a jelszavam.", "Ha van Discord-linkelésed, magad is meg tudod oldani: a <strong>bejelentkezési képernyőn</strong> írd be a <code>/discord recover</code> parancsot — nem kell hozzá belépned. A linkelt Discord-fiókod DM-ébe érkezik egy megerősítő üzenet a Tx-2FA bottól, és jóváhagyás után a rendszer új jelszót generál. Ha van megerősített e-mail-címed a Centerben, a Center belépő oldalán az <strong>Elfelejtetted a jelszavad?</strong> linkkel is újat kérhetsz. Ha egyik sincs, nyiss Discord ticket-et. <em>(Részletek: <a href='csatlakozas.html'>Csatlakozás</a>.)</em>"],
+  ["Elfelejtettem a jelszavam.", "Ha össze van kötve a Discordod, magad is beállíthatsz újat: kérj kódot a Discord-szerverünkön a <code>🔗｜összekötés</code> szobában (vagy a <code>/kod</code> paranccsal), csatlakozz a szerverre, és belépés helyett írd be: <code>/changepass &lt;kód&gt; &lt;új jelszó&gt;</code>. Ha van megerősített e-mail-címed a Centerben, a Center belépő oldalán az <strong>Elfelejtetted a jelszavad?</strong> linkkel is újat kérhetsz. Ha egyik sincs, nyiss Discord ticket-et. <em>(Részletek: <a href='csatlakozas.html'>Kezdő lépések</a>.)</em>"],
   ["Át tudom adni / eladni a fiókom?", "Nem — a <a href='szabalyzat.html'>Szabályzat</a> szerint a fiók megosztása vagy értékesítése tilos."],
-  ["Hogyan linkeljem a Discord-om?", "A játékban írd be <code>/discord add</code>-et, majd a kapott kódot a Discord-on a <strong>Tx-2FA#0316</strong> botnak DM-ben, <strong>VAGY</strong> a <code>#📜｜commands</code> csatornán: <code>/link &lt;kód&gt;</code>. Egy Discordhoz legfeljebb 3 Minecraft-fiók köthető. Részletek: <a href='csatlakozas.html'>Kezdő lépések</a>."]
+  ["Hogyan kössem össze a Discordomat?", "Kérj kódot a Discord-szerverünkön a <code>🔗｜összekötés</code> szobában a <strong>Kód kérése</strong> gombbal (vagy a <code>/kod</code> paranccsal), a játékban írd be: <code>/link &lt;kód&gt;</code>, és ha a saját Discord-nevedet látod: <code>/link confirm</code>. Egy Discordhoz legfeljebb 3 Minecraft-fiók köthető. <em>(Részletek: <a href='csatlakozas.html'>Kezdő lépések</a>.)</em>"],
+  ["Hogyan állítsam be a 2FA-t?", "Az összekötéssel magától bekapcsol, és új IP-címről kér jóváhagyást a Discordodon. A játékban állíthatod: <code>/2fa newip</code> (csak új IP-címről), <code>/2fa always</code> (minden belépésnél), <code>/2fa off</code> (kikapcsolva)."],
+  ["Nem ír nekem a Tx-2FA bot.", "Legyél fent a <a href='https://dc.topixity.hu'>Discord-szerverünkön</a>, és engedélyezd rajta a <strong>privát üzeneteket</strong>, utána lépj be újra. Ha már nem férsz hozzá az összekötött Discordodhoz, nyiss Discord ticket-et."]
 ]) }}
 
 ## Hibák / problémák
@@ -38,6 +40,7 @@
 ]) }}
 
 <!-- JAVÍTVA 2026-12-01 (audit): IP-limit = proxy Topixity-Core ip-limit.properties max-per-ip=4; nLogin autologin.premium
-     és session KI (minden belépés jelszavas); Discord account.limit 3 (nlogin/premium/2fa/discord.yml); kézbesítés és
+     és session KI (minden belépés jelszavas); Discord account.limit 3 (nlogin/premium/2fa/discord.yml); összekötés, 2FA és
+     új jelszó: TX2FA plugin (2026-12-30); kézbesítés és
      elállás = Center ÁSZF 10.1 / 11.2; /rang = Topixity-Core (rang + lejárat). A „~30 másodperc” állítás nem mérhető,
      ezért az ÁSZF szövege váltotta. A #ticket csatornanév nem ellenőrizhető (Discord) — kivéve. -->
