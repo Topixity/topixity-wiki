@@ -3,11 +3,147 @@
   "description": "A Topixity Network játékos wiki-je",
   "language": "hu",
   "author": "Topixity Network",
-  "links": {
-    "sidebar": {
-      "Webshop": "https://shop.topixity.hu",
-      "Discord": "https://dc.topixity.hu",
-      "Topixity.hu": "https://topixity.hu"
+  "variables": {
+    "ip": "play.topixity.hu",
+    "ip_bedrock": "br.topixity.hu",
+    "port_bedrock": "19132",
+    "shop": "https://center.topixity.hu",
+    "discord": "https://dc.topixity.hu",
+    "site": "https://topixity.hu",
+    "tx": {
+      "szerverek": [
+        {
+          "kulcs": "smp",
+          "nev": "SMP",
+          "leiras": "Közösségi survival: klánok, skillek, saját gazdaság.",
+          "kep": "smp.png",
+          "szin": "#0e9a68",
+          "szinSotet": "#34d399",
+          "utvonal": "szerver/smp/README.md"
+        },
+        {
+          "kulcs": "pvp",
+          "nev": "PVP",
+          "leiras": "Kit-alapú harc, 1v1–5v5, gyorskeresés.",
+          "kep": "pvp.png",
+          "px": true,
+          "szin": "#2f6fe4",
+          "szinSotet": "#6aa6ff",
+          "utvonal": "szerver/pvp/README.md"
+        },
+        {
+          "kulcs": "randomkits",
+          "nev": "RandomKits",
+          "leiras": "Random kit, aréna, bányák, napi boss.",
+          "kep": "rk.png",
+          "szin": "#7c3aed",
+          "szinSotet": "#a78bfa",
+          "utvonal": "szerver/randomkits/README.md"
+        }
+      ],
+      "szerverMap": {
+        "smp": {
+          "kulcs": "smp",
+          "nev": "SMP",
+          "leiras": "Közösségi survival: klánok, skillek, saját gazdaság.",
+          "kep": "smp.png",
+          "szin": "#0e9a68",
+          "szinSotet": "#34d399",
+          "utvonal": "szerver/smp/README.md"
+        },
+        "pvp": {
+          "kulcs": "pvp",
+          "nev": "PVP",
+          "leiras": "Kit-alapú harc, 1v1–5v5, gyorskeresés.",
+          "kep": "pvp.png",
+          "px": true,
+          "szin": "#2f6fe4",
+          "szinSotet": "#6aa6ff",
+          "utvonal": "szerver/pvp/README.md"
+        },
+        "randomkits": {
+          "kulcs": "randomkits",
+          "nev": "RandomKits",
+          "leiras": "Random kit, aréna, bányák, napi boss.",
+          "kep": "rk.png",
+          "szin": "#7c3aed",
+          "szinSotet": "#a78bfa",
+          "utvonal": "szerver/randomkits/README.md"
+        }
+      },
+      "fomenu": [
+        {
+          "kulcs": "szerverek",
+          "cim": "Szerverek",
+          "utvonal": "README.md"
+        },
+        {
+          "kulcs": "szabalyzat",
+          "cim": "Szabályzat",
+          "utvonal": "szabalyzat.md"
+        },
+        {
+          "kulcs": "csatlakozas",
+          "cim": "Csatlakozás",
+          "utvonal": "csatlakozas.md"
+        },
+        {
+          "kulcs": "gyik",
+          "cim": "GYIK",
+          "utvonal": "gyik.md"
+        }
+      ],
+      "lepesek": [
+        {
+          "cim": "Csatlakozz",
+          "leiras": "play.topixity.hu, Java és Bedrock",
+          "utvonal": "csatlakozas.md"
+        },
+        {
+          "cim": "Regisztrálj",
+          "leiras": "/register a játékban, utána Discord-linkelés",
+          "utvonal": "csatlakozas.md"
+        },
+        {
+          "cim": "Olvasd el a szabályzatot",
+          "leiras": "9 alapszabály minden szerveren",
+          "utvonal": "szabalyzat.md"
+        }
+      ],
+      "alapszabalyok": 9,
+      "szabalyUtvonal": "szabalyzat.md",
+      "tudnivalok": [
+        {
+          "cim": "Csatlakozás",
+          "utvonal": "csatlakozas.md"
+        },
+        {
+          "cim": "GYIK",
+          "utvonal": "gyik.md"
+        },
+        {
+          "cim": "Center",
+          "utvonal": "center.md"
+        },
+        {
+          "cim": "Tiltott modok",
+          "utvonal": "tiltott-modok.md"
+        },
+        {
+          "cim": "Voice chat",
+          "utvonal": "voice-chat.md"
+        }
+      ],
+      "linkek": {
+        "site": "https://topixity.hu",
+        "center": "https://center.topixity.hu",
+        "discord": "https://dc.topixity.hu"
+      }
     }
-  }
+  },
+  "plugins": [
+    "-search",
+    "-lunr",
+    "-fontsettings"
+  ]
 }

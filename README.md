@@ -1,29 +1,44 @@
+{% import "/_lib/tx.md" as tx %}
+
 # Topixity Wiki
 
-Üdv a **Topixity Network** játékos wiki-jében — minden, amit tudnod kell a játékhoz.
+<p class="tx-lead">Minden, amit a hálózatról tudni érdemes — parancsok, mechanikák, szabályok. Válaszd ki, melyik szerverről kérdezel.</p>
 
-## Gyors infó
+## Szerverek
 
-| | |
-|---|---|
-| **Java IP** | `play.topixity.hu` |
-| **Bedrock IP** | `br.topixity.hu:19132` |
-| **Verzió** | 1.18.2 — 1.21.x |
-| **Webshop** | [shop.topixity.hu](https://shop.topixity.hu) |
-| **Discord** | [dc.topixity.hu](https://dc.topixity.hu) |
+{{ tx.cards([
+  ["Survival",    "SMP", "szerver/smp/index.html", "Közösségi survival területvédelemmel, gazdasággal, skillrendszerrel és klánokkal."],
+  ["Practice PvP", "PVP", "szerver/pvp/index.html", "Kit-alapú harc 1v1-től 5v5-ig, gyorskeresés, saját kit-szerkesztő és ranked torna."],
+  ["Random kit", "RandomKits", "szerver/randomkits/index.html", "Minden élet új, véletlen felszerelés: arénák, bányák, napi boss, Kit-háború és Battlepass."]
+]) }}
 
-## Mit találsz itt?
+## Csatlakozás
 
-- **Csatlakozás** — Java és Bedrock útmutató
-- **Első belépés** — nLogin regisztráció
-- **Rangok** — VIP csomagok és előnyök
-- **Alapparancsok** — a leggyakoribb parancsok
-- **Lands** — területvédelem
-- **Shopok** — kereskedés a játékosok között
-- **Szabályzat** — fontos szabályok
+{{ tx.table(["Kiadás", "Cím", "Verzió"], [
+  ["Java",    "`play.topixity.hu`",             "1.20.4 vagy újabb"],
+  ["Bedrock", "`br.topixity.hu` port `19132`",  "legfrissebb"]
+]) }}
 
-## Új vagy?
+Új vagy? Indulj a [Csatlakozás](csatlakozas.md) oldalon — regisztráció, bejelentkezés, Discord linkelés.
 
-Kezdd a [Csatlakozás](csatlakozas.md) oldallal, majd az [Első belépés](elso-belepes.md) útmutatóval.
+## Topixity
 
-Ha valami nem világos, nézd meg a [GYIK](gyik.md)-et vagy kérdezz **Discord**-on a `#help` csatornán.
+{{ tx.cards([
+  ["Kezdés",  "Csatlakozás",   "csatlakozas.html",   "Java és Bedrock belépés, regisztráció, Discord-linkelés."],
+  ["Center",  "Topixity Center", "center.html",      "Rangok, coinok, statisztikák és a fiókod — egy helyen."],
+  ["Szabályok", "Szabályzat",  "szabalyzat.html",    "Mi megengedett, mi nem, és mi jár érte."],
+  ["Kérdések", "GYIK",         "gyik.html",          "A leggyakoribb kérdések egy helyen."]
+]) }}
+
+## Jó tudni
+
+{{ tx.cards([
+  ["Szabályok", "Tiltott modok", "tiltott-modok.html", "X-Ray, AutoFish, Baritone és a többi — a teljes lista."],
+  ["Hang",    "Voice chat",    "voice-chat.html",    "Beszéd a szerveren — beállítás és használat."]
+]) }}
+
+## Hasznos linkek
+
+- **Topixity** — [topixity.hu](https://topixity.hu)
+- **Center** (rangok, coinok, fiók) — [center.topixity.hu](https://center.topixity.hu)
+- **Discord** — [dc.topixity.hu](https://dc.topixity.hu)
