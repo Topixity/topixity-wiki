@@ -21,7 +21,7 @@
   ["**Toplisták**",       "Ki áll az élen a hálózaton"],
   ["**Eventek**",         "Mikor és mi jön legközelebb a szervereken — KOTH, parkour, ranked, UHC…"],
   ["**Játékosok**",       "Más játékosok nyilvános profilja"],
-  ["**Fiókom**",          "Jelszó, e-mail-cím, Discord-összekötés (a Discord-rangodhoz), a Center kétlépcsős belépése (hitelesítő alkalmazással), rendeléseid"]
+  ["**Fiókom**",          "Jelszó, e-mail-cím, Discord-összekötés (az esemény-emlékeztetőkhöz), a Center kétlépcsős belépése (hitelesítő alkalmazással), rendeléseid"]
 ]) }}
 
 ## Belépés
