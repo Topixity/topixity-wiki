@@ -38,7 +38,7 @@
 
 Új eszközről a jelszavad után a Center egy **hatjegyű kódot** is kér. Kódot az összekötött Discord-fiókoddal kérhetsz a `🔗｜összekötés` szobában vagy a `/kod` paranccsal. Utána azon az eszközön elég a jelszavad. Ha a játékban `/2fa off`-ra állítottad a 2FA-t, vagy hitelesítő alkalmazást használsz, a belépéshez nem kell Discord-kód.
 
-Kód kell **mindig** ezekhez, kikapcsolt 2FA mellett is: új jelszó, az e-mail-cím megadása, cseréje vagy levétele, és a hitelesítő alkalmazás bekapcsolása. Így aki csak a jelszavadat tudja, ezeket nem írhatja át.
+Kód kell **mindig** ezekhez, kikapcsolt 2FA mellett is: új jelszó, az e-mail-cím megadása, cseréje vagy levétele, és a hitelesítő alkalmazás bekapcsolása. **Hiába tudja valaki a jelszavad, a fiókodat ezzel nem tudja ellopni.**
 
 {{ tx.note("figyelem", "A kódot ne add oda senkinek", "Csapattag <strong>soha</strong> nem kéri el. Ha nincs összekötve a Discordod, a fiókodat csak a jelszavad védi: összekötni a játékban, a <code>/link</code> paranccsal tudod.") }}
 
