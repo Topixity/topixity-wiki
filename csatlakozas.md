@@ -72,7 +72,7 @@ Egy Discord-fiókhoz legfeljebb **3** Minecraft-fiókot köthetsz. Frissen, 10 p
 
 {{ tx.note("info", "Telefonon játszol?", "A Minecraft kiléphet, amíg a Discordot nyitod meg. Nem baj: nyomd meg az <strong>Én vagyok</strong> gombot, és <strong>2 percen belül</strong> lépj be újra a jelszavaddal. Ekkor már nem kérdezünk rá.") }}
 
-**Nem te léptél be?** Nyomd meg a **Nem én vagyok** gombot, és azonnal változtass jelszót, mert valaki tudja a mostanit. Ha véletlenül már jóváhagytad, a **Nem én voltam** gomb kilépteti az illetőt, és 10 percre lezárja a fiókod. Új jelszót ez idő alatt is beállíthatsz (lásd 4. pont).
+**Nem te léptél be?** Nyomd meg a **Nem én vagyok** gombot, és azonnal változtass jelszót, mert valaki tudja a mostanit. A gomb 10 percre lezárja a fiókod, de új jelszót ez idő alatt is beállíthatsz (lásd 4. pont). Ha véletlenül mégis jóváhagytad, azonnal nyiss **ticketet** a Discord-szerverünkön, hogy a staff kiléptesse az illetőt.
 
 ### A 2FA beállítása
 
